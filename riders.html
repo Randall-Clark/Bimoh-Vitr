@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Become a rider — Bimoh</title>
+  <meta name="description" content="Become a Bimoh rider: deliver orders from merchants in your neighbourhood, at your own pace, and earn money.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css?v=61">
+</head>
+<body class="page-pilotes">
+
+<a class="skip" href="#content">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header site-header--solid site-header--overlay">
+  <div class="header-inner">
+    <a href="index.html" class="brand" aria-label="Bimoh, home">
+      <img src="assets/logo/bimoh-logo-horizontal-degrade-2.svg" alt="Bimoh" width="132" height="36">
+    </a>
+    <div class="nav-actions">
+      <div class="lang-switch has-menu">
+        <button class="menu-btn lang-btn" aria-expanded="false" aria-controls="menu-lang" aria-label="Change language, current language: English">
+          <svg class="globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.8 5.2 3.8 8.5s-1.2 6.1-3.8 8.5c-2.6-2.4-3.8-5.2-3.8-8.5s1.2-6.1 3.8-8.5z"/></svg>
+          EN <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg>
+        </button>
+        <ul class="menu menu--right" id="menu-lang">
+          <li><a href="#" lang="en" aria-current="true">English</a></li>
+          <li><a href="#" lang="fr">Français</a></li>
+        </ul>
+      </div>
+      <a href="#signup" class="btn btn-ink header-cta">Sign up</a>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+
+  <!-- ============ 1. VIDEO HERO + SIGN-UP ============ -->
+  <section class="rider-hero" aria-labelledby="rider-title">
+    <div class="rider-media" aria-hidden="true">
+      <!-- Background video: put your file in assets/video/pilotes.mp4 (and a cover image in assets/img/pilotes-poster.jpg).
+           Recommended: 1920 × 1080, 10–20 s loop, no sound, under 8 MB. -->
+      <video class="rider-video" autoplay muted loop playsinline preload="metadata" poster="assets/img/pilotes-poster.jpg">
+        <source src="assets/video/pilotes.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="wrap rider-row">
+      <div class="rider-copy">
+        <h1 id="rider-title">Earn more on the move</h1>
+        <p>Choose when you deliver, follow your earnings and get started in just a few steps.</p>
+      </div>
+
+      <!-- Form: sends to the sign-up page (address to update when the service is ready) -->
+      <form id="signup" class="rider-form" action="https://bimoh.app/devenir-pilote" method="get">
+        <h2>Start delivering with Bimoh</h2>
+        <div class="rf-field">
+          <label for="rf-email">Email address</label>
+          <input id="rf-email" name="email" type="email" autocomplete="email" placeholder="Enter your email address" required>
+        </div>
+        <div class="rf-field">
+          <label for="rf-tel">Phone number</label>
+          <div class="rf-phone">
+            <div class="rf-cc">
+              <input type="hidden" name="country_code" value="+229">
+              <button type="button" class="rf-cc-btn" aria-haspopup="listbox" aria-expanded="false" aria-controls="rf-cc-list" aria-label="Country code: Benin +229">
+                <span class="flag flag--bj"></span><span class="cc-val">+229</span>
+              </button>
+              <ul class="rf-cc-list" id="rf-cc-list" role="listbox" aria-label="Country code" tabindex="-1" hidden>
+                <li role="option" id="cc-bj" data-code="+229" data-flag="bj" data-cities="Cotonou|Porto-Novo|Abomey-Calavi|Parakou|Bohicon|Ouidah" aria-selected="true"><span class="flag flag--bj"></span><span class="cc-name">Benin</span><span class="cc-code">+229</span></li>
+                <li role="option" id="cc-tg" data-code="+228" data-flag="tg" data-cities="Lomé|Kara|Sokodé|Kpalimé|Atakpamé" aria-selected="false"><span class="flag flag--tg"></span><span class="cc-name">Togo</span><span class="cc-code">+228</span></li>
+                <li role="option" id="cc-ci" data-code="+225" data-flag="ci" data-cities="Abidjan|Bouaké|Yamoussoukro|San-Pédro|Daloa|Korhogo" aria-selected="false"><span class="flag flag--ci"></span><span class="cc-name">Côte d'Ivoire</span><span class="cc-code">+225</span></li>
+                <li role="option" id="cc-sn" data-code="+221" data-flag="sn" data-cities="Dakar|Thiès|Saint-Louis|Touba|Rufisque|Mbour" aria-selected="false"><span class="flag flag--sn"></span><span class="cc-name">Senegal</span><span class="cc-code">+221</span></li>
+              </ul>
+            </div>
+            <input id="rf-tel" name="phone" type="tel" autocomplete="tel-national" placeholder="Enter your phone number" required>
+          </div>
+        </div>
+        <div class="rf-field rf-ville">
+          <label for="rf-city">City</label>
+          <div class="rf-city">
+            <input id="rf-city" name="city" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="rf-city-list" autocomplete="off" placeholder="Choose your city" required>
+            <div class="rf-city-list" id="rf-city-list" role="listbox" aria-label="Cities" hidden></div>
+          </div>
+        </div>
+        <p class="rf-legal">By signing up, you confirm that you have read and understood our <a href="privacy.html">Privacy Notice</a>.</p>
+        <button type="submit" class="btn btn-ink btn-lg rf-submit">Sign up now</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ 2. EARN ON YOUR SCHEDULE ============ -->
+  <section class="freedom" aria-labelledby="freedom-title">
+    <div class="wrap">
+      <h2 id="freedom-title">Earn on your own schedule</h2>
+      <p class="freedom-lead">Deliver whenever you're available, whether that's a few hours a week or every day. With Bimoh, you ride at your own pace and earn money with every delivery, close to home.</p>
+      <div class="freedom-grid">
+        <div class="freedom-item">
+          <img class="freedom-ico" src="assets/icon/money.png" alt="" width="48" height="48" loading="lazy">
+          <h3>Clear earnings</h3>
+          <p>Every completed delivery is paid.</p>
+        </div>
+        <div class="freedom-item">
+          <img class="freedom-ico" src="assets/icon/calendar.png" alt="" width="48" height="48" loading="lazy">
+          <h3>Flexible hours</h3>
+          <p>Motorbike, electric bike or car: go online whenever you want and stop whenever you want.</p>
+        </div>
+        <div class="freedom-item">
+          <img class="freedom-ico" src="assets/icon/pin.png" alt="" width="48" height="48" loading="lazy">
+          <h3>Your neighbourhood, your routes</h3>
+          <p>Bimoh tells you where to pick up each order and where to deliver it, as close to home as possible.</p>
+        </div>
+        
+        <div class="freedom-item">
+          <img class="freedom-ico" src="assets/icon/support.png" alt="" width="48" height="48" loading="lazy">
+          <h3>A team to help you</h3>
+          <p>A problem on the road or with Bimoh? The Bimoh team is here to help.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3. SIGN-UP PROCESS ============ -->
+  <section class="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <p class="process-eyebrow">Sign-up</p>
+      <h2 id="process-title">4 simple steps to get started</h2>
+      <p class="process-lead">A clear path from start to finish, so you are ready to ride quickly.</p>
+      <!-- Illustrations: transparent PNG, about 1000 × 1000 px -->
+      <div class="process-grid">
+        <article class="pstep">
+          <div class="ph pstep-img pstep-img--1"><img src="assets/img/register1.png" alt="" width="800" height="800"></div>
+          <p class="pstep-n">Step 1</p>
+          <h3>Sign up</h3>
+          <p>Enter your name, city and phone number to submit your application. It only takes a few minutes.</p>
+        </article>
+        <article class="pstep">
+          <div class="ph pstep-img pstep-img--2"><img src="assets/img/register2.png" alt="" width="800" height="800"></div>
+          <p class="pstep-n">Step 2</p>
+          <h3>Send your documents</h3>
+          <p>Add a valid ID and the requested documents, as clear and readable photos, so you can be attached to a partner agency near you.</p>
+        </article>
+        <article class="pstep">
+          <div class="ph pstep-img pstep-img--3"><img src="assets/img/register3.png" alt="" width="800" height="800"></div>
+          <p class="pstep-n">Step 3</p>
+          <h3>Get your kit</h3>
+          <p>Once your profile is approved, you receive instructions to get your Bimoh bag and equipment.</p>
+        </article>
+        <article class="pstep">
+          <div class="ph pstep-img pstep-img--4"><img src="assets/img/register4.png" alt="" width="800" height="800"></div>
+          <p class="pstep-n">Step 4</p>
+          <h3>Start delivering</h3>
+          <p>No app to download: receive your delivery requests directly on WhatsApp, deliver to the customer and confirm the handover in one click. Let's go!</p>
+          <a href="#signup" class="btn btn-ink btn-sm">Sign up</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4. WHAT YOU NEED ============ -->
+  <section class="section section--rose">
+    <div class="wrap split">
+      <div>
+        <h2>What you need to get started</h2>
+        <p>The exact requirements may vary depending on your city.</p>
+        <ul class="checks">
+          <li>Be at least 21 years old</li>
+          <li>A valid ID</li>
+          <li>A driving licence held for at least 1 year</li>
+          <li>A means of transport: motorbike, electric bike or car</li>
+          <li>A smartphone with an internet connection</li>
+        </ul>
+        <a href="#signup" class="btn">Sign up</a>
+        <p class="fineprint">*Sign-up subject to approval. Conditions apply. <a href="terms.html">See the terms</a></p>
+      </div>
+      <div class="split-media split-media--badge"><img src="assets/img/certified.png" alt="" width="1024" height="1024" loading="lazy"></div>
+    </div>
+  </section>
+
+  <!-- ============ 5. IMAGE BAND ============ -->
+  <section class="join-band" aria-labelledby="join-title">
+    <div class="join-media ph"><img src="assets/img/joins-us.jpg" alt="Bimoh billboard in the street" width="1313" height="736" loading="lazy"></div>
+  </section>
+
+  <!-- ============ 6. RIDER FAQ ============ -->
+  <section class="section section--cream faq">
+    <div class="wrap faq-wrap">
+      <h2>FAQs</h2>
+      <div class="faq-list">
+        <details name="faq">
+          <summary>What are the requirements to become a rider?</summary>
+          <div class="faq-a"><p>You must be at least 21 years old, with a valid ID, a driving licence held for at least 1 year, a means of transport and a smartphone with an internet connection. Requirements may vary depending on your city.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Which vehicle can I deliver with?</summary>
+          <div class="faq-a"><p>You can deliver by motorbike, electric bike or car.</p></div>
+        </details>
+        <details name="faq">
+          <summary>How long does sign-up take?</summary>
+          <div class="faq-a"><p>The form only takes a few minutes. Your profile is then checked, usually within 1 to 3 days, before you can start delivering.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Do I choose my hours?</summary>
+          <div class="faq-a"><p>Yes. You go online whenever you want and stop whenever you want, whether that's a few hours a week or every day.</p></div>
+        </details>
+        <details name="faq">
+          <summary>How do I get paid?</summary>
+          <div class="faq-a"><p>Every completed delivery is paid. Your earnings are paid to you directly by the partner delivery agency you are attached to, according to its own terms.</p></div>
+        </details>
+        <details name="faq">
+          <summary>In which cities is Bimoh recruiting riders?</summary>
+          <div class="faq-a"><p>Bimoh is recruiting in Benin, Togo, Côte d'Ivoire and Senegal. Choose your city in the sign-up form. [To check: cities open.]</p></div>
+        </details>
+        <details name="faq">
+          <summary>Who do I contact if there is a problem?</summary>
+          <div class="faq-a"><p>A problem on the road or with Bimoh? The Bimoh team is here to help: <a href="help.html#contact">contact us</a>.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer" id="download">
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <a href="index.html" aria-label="Bimoh, home"><img src="assets/logo/bimoh-logo-horizontal-blanc.svg" alt="Bimoh" width="124" height="34"></a>
+      <!-- Replace # with the App Store / Google Play links -->
+      <div class="stores">
+        <a href="#" class="store-badge" aria-label="Download on the App Store"><img src="assets/img/app-store-badge.png" alt="Download on the App Store" height="44"></a>
+        <a href="#" class="store-badge" aria-label="Get it on Google Play"><img src="assets/img/google-play-badge.png" alt="Get it on Google Play" height="44"></a>
+      </div>
+    </div>
+    <nav class="footer-cols" aria-label="Footer">
+      <div>
+        <p class="fh">Discover</p>
+        <ul><li><a href="discover.html#shops">Shops</a></li><li><a href="discover.html#services">Services</a></li></ul>
+      </div>
+      <div>
+        <p class="fh">Join</p>
+        <ul><li><a href="partners.html">Become a partner</a></li><li><a href="riders.html">Become a rider</a></li></ul>
+      </div>
+      <div>
+        <p class="fh">Bimoh</p>
+        <ul><li><a href="about.html">About</a></li><li><a href="careers.html">Careers</a></li><li><a href="newsroom.html">Newsroom</a></li></ul>
+      </div>
+      <div>
+        <p class="fh">Need help?</p>
+        <ul><li><a href="help.html#contact">Contact us</a></li><li><a href="help.html#help-center">Help Center</a></li><li><a href="help.html#safety">Safety</a></li><li><a href="help.html#report">Report a problem</a></li></ul>
+      </div>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 Bimoh</p>
+    <p class="legal"><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></p>
+    <ul class="socials">
+      <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6" fill="currentColor"/></svg></a></li>
+      <li><a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M14 4v10.5a3.5 3.5 0 1 1-3.5-3.5M14 4c.5 2.6 2.2 4 5 4.2"/></svg></a></li>
+      <li><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14.5 8H16V5h-2a3.5 3.5 0 0 0-3.5 3.5V11H8v3h2.5v6h3v-6H16l.5-3h-3V9a1 1 0 0 1 1-1z"/></svg></a></li>
+      <li><a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M5 19l1.2-3.6A7.5 7.5 0 1 1 9 18.2z"/><path d="M9.5 9.5c.3 2 2.3 4 4.5 4.6l1-1.2-1.6-.8-.6.7c-.9-.4-1.6-1.1-2-2l.7-.6-.8-1.6z"/></svg></a></li>
+    </ul>
+    <p class="lang">English</p>
+  </div>
+</footer>
+
+<script src="js/main.js?v=60" defer></script>
+</body>
+</html>
