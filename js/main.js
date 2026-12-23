@@ -29,7 +29,11 @@
       document.querySelectorAll("#menu-lang a").forEach(function (x) { x.removeAttribute("aria-current"); });
       a.setAttribute("aria-current", "true");
       var btn = document.querySelector(".lang-btn");
-      btn.childNodes.forEach(function (n) { if (n.nodeType === 3 && n.textContent.trim()) n.textContent = " " + code.toUpperCase() + " "; });
+      if (btn) {
+        btn.childNodes.forEach(function (n) {
+          if (n.nodeType === 3 && n.textContent.trim()) n.textContent = " " + code.toUpperCase() + " ";
+        });
+      }
       closeAll();
     });
   });
@@ -104,6 +108,7 @@
     };
     requestAnimationFrame(loop);
   }
+
   /* ---------- Formulaire « Signaler un problème » (page aide.html) ----------
      Ouvre la messagerie avec le signalement prérempli.
      À remplacer par un envoi vers un serveur quand il existera. */
@@ -122,6 +127,7 @@
         "&body=" + encodeURIComponent(body);
     });
   }
+
   /* ---------- Découvrir : mot qui se réécrit + polaroïds synchronisés ---------- */
   var rot = document.querySelector(".rotator");
   var frames = document.querySelectorAll(".polaroid .shots");
@@ -129,7 +135,6 @@
     var words = rot.dataset.words.split("|");
     var w = 0;
     var pause = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
-    // Dans chaque cadre, affiche la photo n° n (fondu géré en CSS)
     var show = function (n) {
       frames.forEach(function (f) {
         Array.prototype.forEach.call(f.children, function (shot, k) { shot.classList.toggle("is-active", k === n); });
@@ -148,6 +153,7 @@
       }
     })();
   }
+
   /* ---------- Découvrir : carte alignée en haut du texte, qui déborde toujours d'autant ---------- */
   var showSec = document.querySelector(".showcase");
   var solo = document.querySelector(".polaroid-solo");
@@ -168,6 +174,7 @@
     window.addEventListener("load", fit);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
   }
+
   /* ---------- Découvrir : carrousel Services (2 diapositives) ---------- */
   var svc = document.querySelector(".svc-carousel");
   if (svc) {
@@ -181,7 +188,6 @@
         sl.classList.remove("from-left");
         if (k === n && dir < 0) sl.classList.add("from-left");
       });
-      // laisse le navigateur appliquer la position de départ avant d'animer
       requestAnimationFrame(function () {
         slides.forEach(function (sl, k) {
           var on = k === n;
@@ -200,6 +206,7 @@
       if (e.key === "ArrowRight") go(cur + 1, 1);
     });
   }
+
   /* ---------- En-tête transparent qui devient blanc au défilement ---------- */
   var overlayHeader = document.querySelector(".site-header--overlay");
   if (overlayHeader) {
@@ -207,6 +214,7 @@
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
   }
+
   /* ---------- Partenaires : cartes qui s'élargissent (ouverture au clic / toucher / Entrée) ---------- */
   document.querySelectorAll(".xcard").forEach(function (c) {
     var toggle = function () {
@@ -217,6 +225,7 @@
     c.addEventListener("click", function (e) { if (!e.target.closest("a")) toggle(); });
     c.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
   });
+
   /* ---------- Partenaires : avantages (liste + carte de détails à droite) ----------
      Survol = la carte change (ordinateur). Toucher / clavier fonctionnent aussi. */
   var advPanel = document.getElementById("adv-panel");
@@ -242,7 +251,7 @@
       if (canHover) {
         btn.addEventListener("mouseenter", function () {
           clearTimeout(hoverTimer);
-          hoverTimer = setTimeout(function () { pick(btn); }, 70); // évite le clignotement en traversant la liste
+          hoverTimer = setTimeout(function () { pick(btn); }, 70);
         });
       }
       btn.addEventListener("click", function () {
@@ -258,6 +267,7 @@
       });
     });
   }
+
   /* ---------- Pilotes : vidéo de fond (mise en pause si l'utilisateur préfère moins d'animations) ---------- */
   var riderVideo = document.querySelector(".rider-video");
   if (riderVideo && reduceMotion) { riderVideo.removeAttribute("autoplay"); riderVideo.pause(); }
@@ -322,7 +332,7 @@
   });
   var current = (pays[0] || {}).flag, items = [], active = -1;
   function norm(t) { return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim(); }
-  function esc(t) { return t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
+  function esc(t) { return t.replace(/&/g, '&').replace(/</g, '<').replace(/"/g, '"'); }
 
   function render() {
     var q = norm(input.value), html = '', n = 0;
@@ -471,6 +481,67 @@
   update();
 })();
 
+/* Newsroom : formulaire newsletter (évite la 404 tant que la route n'est pas déployée) */
+(function () {
+  var form = document.querySelector('form[data-form="newsletter"], #newsletter-form');
+  if (!form) return;
+
+  var statusEl = form.querySelector('.nl-status, [role="status"]');
+  var setStatus = function (msg, isErr) {
+    if (!statusEl) return;
+    statusEl.textContent = msg;
+    statusEl.classList.toggle('is-err', !!isErr);
+    statusEl.classList.toggle('is-ok', !isErr);
+  };
+
+  form.addEventListener('submit', function (e) {
+    var endpoint = form.getAttribute('action') || '';
+    var isLocalOrUnready =
+      !endpoint ||
+      window.location.protocol === 'file:' ||
+      form.dataset.mock === 'true';
+
+    if (form.dataset.endpointReady !== 'true' || isLocalOrUnready) {
+      e.preventDefault();
+      var input = form.querySelector('input[type="email"]');
+      var email = input ? input.value.trim() : '';
+      if (!email) return;
+
+      try {
+        var list = JSON.parse(localStorage.getItem('bimoh_nl_pending') || '[]');
+        list.push({ email: email, at: new Date().toISOString() });
+        localStorage.setItem('bimoh_nl_pending', JSON.stringify(list));
+      } catch (_) {}
+
+      form.reset();
+      setStatus("Inscription enregistrée localement (endpoint en cours de déploiement).");
+      return;
+    }
+
+    e.preventDefault();
+    var btn = form.querySelector('button[type="submit"]');
+    if (btn) btn.disabled = true;
+    setStatus('Envoi…');
+
+    fetch(endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(Object.fromEntries(new FormData(form).entries()))
+    })
+      .then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        form.reset();
+        setStatus('Merci, votre inscription à la newsletter est confirmée.');
+      })
+      .catch(function () {
+        setStatus("Impossible d'envoyer pour le moment. Réessayez plus tard.", true);
+      })
+      .finally(function () {
+        if (btn) btn.disabled = false;
+      });
+  });
+})();
+
 /* Help Center : recherche dans la FAQ + ouverture de la question visée par un lien */
 (function () {
   var input = document.getElementById('hc-q');
@@ -516,24 +587,32 @@
   var f = document.getElementById('merchant-form');
   if (!f) return;
   var country = f.querySelector('#mi-country'), phone = f.querySelector('#mi-phone'), status = f.querySelector('.mi-status');
-  country.addEventListener('change', function () {
-    var o = country.options[country.selectedIndex], c = o && o.getAttribute('data-code');
-    if (c) { phone.placeholder = c + ' …'; if (!phone.value || /^\+\d{3}\s?$/.test(phone.value)) phone.value = c + ' '; }
-  });
+  if (country && phone) {
+    country.addEventListener('change', function () {
+      var o = country.options[country.selectedIndex], c = o && o.getAttribute('data-code');
+      if (c) { phone.placeholder = c + ' …'; if (!phone.value || /^\+\d{3}\s?$/.test(phone.value)) phone.value = c + ' '; }
+    });
+  }
   f.addEventListener('submit', function (e) {
     e.preventDefault();
     var btn = f.querySelector('button[type="submit"]');
-    btn.disabled = true; status.className = 'mi-status'; status.textContent = 'Sending…';
+    if (btn) btn.disabled = true;
+    if (status) { status.className = 'mi-status'; status.textContent = 'Sending…'; }
     fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(f)).toString() })
       .then(function (r) {
         if (!r.ok) throw new Error(r.status);
-        f.reset(); status.className = 'mi-status is-ok';
-        status.textContent = 'Thank you! Your request has been sent. Our team will contact you shortly.';
+        f.reset();
+        if (status) {
+          status.className = 'mi-status is-ok';
+          status.textContent = 'Thank you! Your request has been sent. Our team will contact you shortly.';
+        }
       })
       .catch(function () {
-        status.className = 'mi-status is-err';
-        status.textContent = 'Sorry, your request could not be sent. Please try again or write to support@bimoh.app.';
+        if (status) {
+          status.className = 'mi-status is-err';
+          status.textContent = 'Sorry, your request could not be sent. Please try again or write to support@bimoh.app.';
+        }
       })
-      .then(function () { btn.disabled = false; });
+      .finally(function () { if (btn) btn.disabled = false; });
   });
 })();
