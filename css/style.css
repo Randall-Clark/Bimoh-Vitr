@@ -2066,3 +2066,25 @@ html.has-dialog { overflow: hidden; scrollbar-gutter: stable; }
   .shop-card[aria-hidden="true"] { display: none; }
 }
 .shop-band + .wheel-actions { margin-top: clamp(28px, 3vw, 44px); }
+/* Careers : en-tête sans menu central — logo à gauche, actions à droite */
+.page-careers .header-inner { grid-template-columns: 1fr auto; }
+/* Accueil : sous-titre du hero plus grand, sur une seule ligne (sur ordinateur) */
+.hero-inner { max-width: 1200px; }
+.hero-sub { max-width: none; font-size: clamp(16px, 1.55vw, 23px); margin-top: 20px; }
+@media (min-width: 1000px) { .hero-sub { white-space: nowrap; } }
+/* Partenaires : section « Get more info » (formulaire marchand) */
+.merchant-info { background: #fff; scroll-margin-top: 80px; }
+.mi-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+.mi-copy h2 { font-size: clamp(30px, 3.4vw, 46px); line-height: 1.08; letter-spacing: -.02em; margin: 6px 0 16px; }
+.mi-copy > p { font-size: 17px; color: #4a4640; margin-bottom: 22px; }
+.mi-form { max-width: none; background: #F8F7F4; border-radius: 24px; padding: clamp(22px, 3vw, 40px); }
+.mi-form input, .mi-form select, .mi-form textarea { background: #fff; }
+.mi-form textarea { min-height: 110px; }
+.mi-opt { font-weight: 400; color: #77716a; }
+.mi-legal { font-size: 13.5px; color: #77716a; margin: 0; }
+.mi-legal a { color: var(--accent); }
+.mi-status { margin: 0; font-weight: 600; }
+.mi-status:empty { display: none; }
+.mi-status.is-ok { color: #1f7a3d; }
+.mi-status.is-err { color: #b42318; }
+@media (max-width: 900px) { .mi-grid { grid-template-columns: 1fr; } }

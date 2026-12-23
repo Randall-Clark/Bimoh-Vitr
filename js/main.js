@@ -510,3 +510,30 @@
   if (!t) return;
   [].slice.call(t.children).forEach(function (c) { var k = c.cloneNode(true); k.setAttribute('aria-hidden', 'true'); t.appendChild(k); });
 })();
+
+/* Partenaires : formulaire « Get more info » (envoi Netlify Forms sans quitter la page) */
+(function () {
+  var f = document.getElementById('merchant-form');
+  if (!f) return;
+  var country = f.querySelector('#mi-country'), phone = f.querySelector('#mi-phone'), status = f.querySelector('.mi-status');
+  country.addEventListener('change', function () {
+    var o = country.options[country.selectedIndex], c = o && o.getAttribute('data-code');
+    if (c) { phone.placeholder = c + ' …'; if (!phone.value || /^\+\d{3}\s?$/.test(phone.value)) phone.value = c + ' '; }
+  });
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var btn = f.querySelector('button[type="submit"]');
+    btn.disabled = true; status.className = 'mi-status'; status.textContent = 'Sending…';
+    fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(f)).toString() })
+      .then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.reset(); status.className = 'mi-status is-ok';
+        status.textContent = 'Thank you! Your request has been sent. Our team will contact you shortly.';
+      })
+      .catch(function () {
+        status.className = 'mi-status is-err';
+        status.textContent = 'Sorry, your request could not be sent. Please try again or write to support@bimoh.app.';
+      })
+      .then(function () { btn.disabled = false; });
+  });
+})();

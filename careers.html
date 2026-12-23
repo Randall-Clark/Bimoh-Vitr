@@ -6,7 +6,7 @@
   <title>Careers — Bimoh</title>
   <meta name="description" content="Join Bimoh and help improve the lives and activities of millions of users worldwide. Explore open positions.">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=61">
+  <link rel="stylesheet" href="css/style.css?v=66">
 </head>
 <body class="page-careers">
 
@@ -19,11 +19,6 @@
       <img src="assets/logo/bimoh-logo-horizontal.svg" alt="Bimoh" width="132" height="36">
       <span class="brand-tag">Careers</span>
     </a>
-    <nav class="careers-nav" aria-label="Careers">
-      <a href="#jobs">Jobs</a>
-      <a href="#life">Life at Bimoh</a>
-      <a href="#recruiter">Meet our team</a>
-    </nav>
     <div class="nav-actions">
       <div class="lang-switch has-menu">
         <button class="menu-btn lang-btn" aria-expanded="false" aria-controls="menu-lang" aria-label="Change language, current language: English">
@@ -81,47 +76,6 @@
     </div>
   </section>
 
-  <!-- ============ 2. LIFE AT BIMOH ============ -->
-  <section id="life" class="careers-split" aria-labelledby="life-title">
-    <div class="wrap careers-split-row">
-      <div class="careers-split-copy">
-        <h2 id="life-title">Life at Bimoh</h2>
-        <p>We're on a mission to help every merchant, artisan and rider grow, one exchange at a time. Meet the people behind Bimoh and find out why they chose to build their careers with us, and to be part of bringing our platform to life every day.</p>
-      </div>
-      <!-- Video: put your file in assets/video/life-at-bimoh.mp4 and a cover image in assets/img/life-at-bimoh.jpg (16:10 or 4:3). -->
-      <div class="life-media">
-        <video class="life-video" preload="none" playsinline poster="assets/img/life-at-bimoh.jpg">
-          <source src="assets/video/life-at-bimoh.mp4" type="video/mp4">
-        </video>
-        <button type="button" class="life-play" aria-label="Play the video: Life at Bimoh">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
-        </button>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 3. MEET OUR HEAD OF RECRUITMENT ============ -->
-  <section id="recruiter" class="careers-split careers-split--rev" aria-labelledby="recruiter-title">
-    <div class="wrap careers-split-row">
-      <!-- Portrait: replace the note with <img src="assets/img/recruiter.jpg" alt="Portrait of [First name Last name]"> (4:3, light background) -->
-      <div class="ph recruiter-photo"><span class="ph-note">Portrait — Head of Recruitment</span></div>
-      <div class="careers-split-copy">
-        <h2 id="recruiter-title">Meet [First name Last name], Head of Recruitment</h2>
-        <!-- Draft quote: to be reviewed or rewritten by the person quoted -->
-        <blockquote class="recruiter-quote">
-          <p>“At Bimoh, we hire for talent, curiosity and heart. Every person who joins us helps a merchant sell, a rider earn and a customer find what they need. If you want your work to make a real difference in people's daily lives, you'll feel at home here.”</p>
-        </blockquote>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 4. TEAM PHOTO (large) ============ -->
-  <!-- Team photo: replace the note with <img src="assets/img/team.jpg" alt="The Bimoh team" width="WIDTH" height="HEIGHT">
-       The photo spans the full width of the page and is shown whole (never cropped). -->
-  <section class="team-photo" aria-label="The Bimoh team">
-    <div class="ph team-photo-frame"><span class="ph-note">Team photo — the Bimoh team</span></div>
-  </section>
-
   <!-- ============ 5. OPEN POSITIONS + SEARCH ============ -->
   <section id="jobs" class="jobs" aria-labelledby="jobs-title">
     <div class="wrap">
@@ -169,18 +123,12 @@
   </section>
 
   <!-- ============ VIDEO POP-UP (Life at Bimoh) ============ -->
-  <dialog class="video-dialog" id="video-dialog" aria-label="Video: Life at Bimoh">
-    <button type="button" class="video-close" aria-label="Close the video" data-close>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-    </button>
-    <video class="video-dialog-player" controls playsinline preload="none"></video>
-  </dialog>
 
   <!-- ============ SPONTANEOUS APPLICATION FORM (pop-up) ============ -->
   <!-- Files (CV, cover letter) need a server to be received: replace the action below
        with your own endpoint or a form service (Formspree, Getform, Basin…). -->
   <dialog class="apply-dialog" id="apply-dialog" aria-labelledby="apply-title">
-    <form class="apply-form" action="https://bimoh.app/careers/apply" method="post" enctype="multipart/form-data">
+    <form class="apply-form" data-form="careers" action="https://bimoh.app/careers/apply" method="post" enctype="multipart/form-data">
       <button type="button" class="apply-close" aria-label="Close" data-close>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
@@ -224,6 +172,7 @@
         </label>
       </div>
       <p class="apply-legal">By applying, you agree that Bimoh may use your information to review your application. See our <a href="privacy.html">Privacy Notice</a>.</p>
+      <p data-form-status></p>
       <div class="apply-actions">
         <button type="button" class="btn" data-close>Cancel</button>
         <button type="submit" class="btn btn-ink">Send my application</button>
@@ -270,6 +219,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=60" defer></script>
+<script src="js/main.js?v=66" defer></script>
 </body>
 </html>
