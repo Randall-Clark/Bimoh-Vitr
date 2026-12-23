@@ -6,7 +6,7 @@
   <title>Become a partner — Bimoh</title>
   <meta name="description" content="Open your Bimoh shop for free, share your link and receive all your orders in one place.">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=61">
+  <link rel="stylesheet" href="css/style.css?v=66">
 </head>
 <body>
 
@@ -48,7 +48,9 @@
       <p class="eyebrow">Bimoh for business</p>
       <h1>Grow your business with Bimoh</h1>
       <p class="lead">Open your online shop in minutes, share your link wherever you already sell, and receive all your orders in one place.</p>
-      <div class="hero-actions"><a href="#download" class="btn btn-ink btn-lg"><svg class="dl" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></svg> Open my shop</a></div>
+      <div class="hero-actions"><a href="#download" class="btn btn-ink btn-lg"><svg class="dl" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></svg> Open my shop</a>
+        <a href="#get-info" class="btn btn-lg">Get more info</a>
+      </div>
     </div>
   </section>
 
@@ -154,6 +156,90 @@
     </div>
   </section>
 
+  <!-- ============ GET MORE INFO (merchant form) ============
+       On Netlify, submissions appear in: Site > Forms > "merchant-info" (you can turn on email notifications there). -->
+  <section id="get-info" class="section merchant-info" aria-labelledby="mi-title">
+    <div class="wrap mi-grid">
+      <div class="mi-copy">
+        <p class="eyebrow">Get more info</p>
+        <h2 id="mi-title">Let's talk about your business</h2>
+        <p>Leave us your details and a member of the Bimoh team will contact you to answer your questions and help you get started.</p>
+        <ul class="checks">
+          <li>A personal call or WhatsApp message from our team</li>
+          <li>Help setting up your shop and your first products</li>
+          <li>No commitment, free of charge</li>
+        </ul>
+      </div>
+
+      <form class="form mi-form" id="merchant-form" name="merchant-info" method="POST" action="https://bimoh.app/partners/inquiry" data-cf-endpoint="true">
+        <input type="hidden" name="form-name" value="merchant-info">
+        <p class="mi-hp" hidden><label>Leave this field empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <div class="form-row">
+          <div>
+            <label for="mi-first">First name</label>
+            <input id="mi-first" name="first_name" type="text" autocomplete="given-name" required>
+          </div>
+          <div>
+            <label for="mi-last">Last name</label>
+            <input id="mi-last" name="last_name" type="text" autocomplete="family-name" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div>
+            <label for="mi-business">Business name</label>
+            <input id="mi-business" name="business_name" type="text" autocomplete="organization" required>
+          </div>
+          <div>
+            <label for="mi-type">Type of business</label>
+            <select id="mi-type" name="business_type" required>
+              <option value="">Choose…</option>
+              <option>Fashion &amp; accessories</option>
+              <option>Beauty &amp; care</option>
+              <option>Food &amp; catering</option>
+              <option>Handmade &amp; crafts</option>
+              <option>Home &amp; decoration</option>
+              <option>Services</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div>
+            <label for="mi-country">Country</label>
+            <select id="mi-country" name="country" required>
+              <option value="">Choose…</option>
+              <option data-code="+229">Benin</option>
+              <option data-code="+228">Togo</option>
+              <option data-code="+225">Côte d'Ivoire</option>
+              <option data-code="+221">Senegal</option>
+            </select>
+          </div>
+          <div>
+            <label for="mi-city">City</label>
+            <input id="mi-city" name="city" type="text" autocomplete="address-level2" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div>
+            <label for="mi-phone">Phone / WhatsApp</label>
+            <input id="mi-phone" name="phone" type="tel" autocomplete="tel" placeholder="+229 …" required>
+          </div>
+          <div>
+            <label for="mi-email">Email</label>
+            <input id="mi-email" name="email" type="email" autocomplete="email" required>
+          </div>
+        </div>
+        <div>
+          <label for="mi-msg">Your message <span class="mi-opt">(optional)</span></label>
+          <textarea id="mi-msg" name="message" placeholder="Tell us what you sell and what you would like to know."></textarea>
+        </div>
+        <p class="mi-legal">By sending this form, you agree that Bimoh may contact you about your request. See our <a href="privacy.html">Privacy Notice</a>.</p>
+        <button type="submit" class="btn btn-ink">Send my request</button>
+        <p class="mi-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
   <section class="cta-band">
     <div class="wrap">
       <h2>Ready to open your shop?</h2>
@@ -209,6 +295,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=60" defer></script>
+<script src="js/main.js?v=66" defer></script>
 </body>
 </html>
