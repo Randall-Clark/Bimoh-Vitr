@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <!-- Langue : renvoie vers la version anglaise si le visiteur l'a choisie -->
+  <script>(function(){try{if(localStorage.getItem("bimoh-lang")==="en")location.replace("../"+location.pathname.split("/").pop()+location.search+location.hash);}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Actualités — Bimoh</title>
+  <meta name="description" content="Actualités, annonces et événements de Bimoh. Abonne-toi à notre newsletter.">
+  <link rel="alternate" hreflang="en" href="https://bimoh.app/newsroom.html">
+  <link rel="alternate" hreflang="fr" href="https://bimoh.app/fr/newsroom.html">
+  <link rel="alternate" hreflang="x-default" href="https://bimoh.app/newsroom.html">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css?v=68">
+</head>
+<body class="page-newsroom">
+
+<a class="skip" href="#content">Aller au contenu</a>
+
+<!-- ============ HEADER (fixed, white) ============ -->
+<header class="site-header site-header--solid site-header--white">
+  <div class="header-inner">
+    <a href="index.html" class="brand brand--careers" aria-label="Actualités Bimoh, accueil">
+      <img src="../assets/logo/bimoh-logo-horizontal.svg" alt="Bimoh" width="132" height="36">
+      <span class="brand-tag">Actualités</span>
+    </a>
+    <div class="nav-actions">
+      <div class="lang-switch has-menu">
+        <button class="menu-btn lang-btn" aria-expanded="false" aria-controls="menu-lang" aria-label="Changer de langue, langue actuelle : français">
+          <svg class="globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.8 5.2 3.8 8.5s-1.2 6.1-3.8 8.5c-2.6-2.4-3.8-5.2-3.8-8.5s1.2-6.1 3.8-8.5z"/></svg>
+          FR <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg>
+        </button>
+        <ul class="menu menu--right" id="menu-lang">
+          <li><a href="../newsroom.html" lang="en" hreflang="en">English</a></li>
+          <li><a href="newsroom.html" lang="fr" hreflang="fr" aria-current="true">Français</a></li>
+        </ul>
+      </div>
+      <a href="#newsletter" class="btn btn-ink header-cta">S'abonner</a>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+  <h1 class="sr">Actualités Bimoh</h1>
+
+  <!-- ============ NEWS ============
+       Newest article first. For each article: replace the note with <img src="../assets/img/news-X.jpg" alt="">,
+       fill in the title and date, and replace href="#" with the link to the article. -->
+  <section class="nr" aria-label="Dernières actualités">
+    <div class="nr-wrap">
+
+      <!-- No articles yet: this message shows until you add your first article.
+           When you publish one, delete this block and uncomment the templates below. -->
+      <div class="nr-empty">
+        <h2>Dernières actualités</h2>
+        <p>Aucun article pour le moment. Nos premières actualités arrivent bientôt.<br>Abonne-toi à la newsletter pour être le premier informé.</p>
+        <a href="#newsletter" class="btn btn-ink">S'abonner à la newsletter</a>
+      </div>
+
+      <!-- ARTICLE TEMPLATES (inside "~~" replace with "-" when uncommenting)
+      <!~~ Featured article ~~>
+      <article class="nr-featured">
+        <div class="nr-featured-copy">
+          <p class="nr-date">[Month DD, YYYY]</p>
+          <h2 class="nr-featured-title">[Title of the latest article]</h2>
+          <a href="#" class="btn btn-ink">Read more</a>
+        </div>
+        <div class="ph nr-featured-img"><span class="ph-note">Photo — featured article</span></div>
+      </article>
+
+      <hr class="nr-sep">
+
+      <div class="nr-grid nr-grid--2">
+        <article class="nr-card">
+          <a href="#" class="nr-link">
+            <div class="ph nr-img"><span class="ph-note">Photo — article 2</span></div>
+            <h3 class="nr-title">[Article title 2]</h3>
+            <p class="nr-date">[Month DD, YYYY]</p>
+          </a>
+        </article>
+        <article class="nr-card">
+          <a href="#" class="nr-link">
+            <div class="ph nr-img"><span class="ph-note">Photo — article 3</span></div>
+            <h3 class="nr-title">[Article title 3]</h3>
+            <p class="nr-date">[Month DD, YYYY]</p>
+          </a>
+        </article>
+      </div>
+
+      <div class="nr-grid nr-grid--3">
+        <article class="nr-card">
+          <a href="#" class="nr-link">
+            <div class="ph nr-img"><span class="ph-note">Photo — article 4</span></div>
+            <h3 class="nr-title">[Article title 4]</h3>
+            <p class="nr-date">[Month DD, YYYY]</p>
+          </a>
+        </article>
+        <article class="nr-card">
+          <a href="#" class="nr-link">
+            <div class="ph nr-img"><span class="ph-note">Photo — article 5</span></div>
+            <h3 class="nr-title">[Article title 5]</h3>
+            <p class="nr-date">[Month DD, YYYY]</p>
+          </a>
+        </article>
+        <article class="nr-card">
+          <a href="#" class="nr-link">
+            <div class="ph nr-img"><span class="ph-note">Photo — article 6</span></div>
+            <h3 class="nr-title">[Article title 6]</h3>
+            <p class="nr-date">[Month DD, YYYY]</p>
+          </a>
+        </article>
+        <article class="nr-card" hidden>
+          <a href="#" class="nr-link">
+            <div class="ph nr-img"><span class="ph-note">Photo — article 7</span></div>
+            <h3 class="nr-title">[Article title 7]</h3>
+            <p class="nr-date">[Month DD, YYYY]</p>
+          </a>
+        </article>
+        <article class="nr-card" hidden>
+          <a href="#" class="nr-link">
+            <div class="ph nr-img"><span class="ph-note">Photo — article 8</span></div>
+            <h3 class="nr-title">[Article title 8]</h3>
+            <p class="nr-date">[Month DD, YYYY]</p>
+          </a>
+        </article>
+        <article class="nr-card" hidden>
+          <a href="#" class="nr-link">
+            <div class="ph nr-img"><span class="ph-note">Photo — article 9</span></div>
+            <h3 class="nr-title">[Article title 9]</h3>
+            <p class="nr-date">[Month DD, YYYY]</p>
+          </a>
+        </article>
+      </div>
+
+      <div class="nr-more">
+        <button type="button" class="btn" data-more>Show more</button>
+      </div>
+      -->
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER ============
+       To receive the emails, connect this form to a newsletter service (Brevo, Mailchimp, MailerLite…):
+       replace the action below with the address the service gives you. -->
+  <section class="nr-newsletter" id="newsletter" aria-labelledby="nl-title">
+    <div class="nr-wrap">
+      <h2 id="nl-title">Newsletter</h2>
+      <p>Reçois les actualités, annonces et événements Bimoh directement dans ta boîte mail.<br>Abonne-toi avec ton adresse e-mail, c'est gratuit !</p>
+      <form class="nl-form" data-form="newsletter" action="https://bimoh.app/newsletter/subscribe" method="post">
+        <label for="nl-email" class="sr">Adresse e-mail</label>
+        <input id="nl-email" name="email" type="email" autocomplete="email" placeholder="Ton adresse e-mail" required>
+        <button type="submit" class="btn btn-ink">S'abonner</button>
+      </form>
+      <p data-form-status></p>
+      <p class="nl-legal">Tu peux te désabonner à tout moment. Voir notre <a href="privacy.html">Avis de confidentialité</a>.</p>
+      <!-- Address to verify -->
+      <p class="nl-press">Journalistes et demandes éditoriales : <a href="mailto:news@bimoh.app">news@bimoh.app</a></p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER (newsroom) ============ -->
+<footer class="nr-footer" id="download">
+  <div class="nr-wrap nr-footer-grid">
+    <a href="index.html" class="nr-footer-logo" aria-label="Bimoh, accueil"><img src="../assets/logo/bimoh-logo-horizontal.svg" alt="Bimoh" width="140" height="38"></a>
+    <nav aria-labelledby="nrf-1">
+      <p class="nr-footer-h" id="nrf-1">Bimoh</p>
+      <ul>
+        <li><a href="newsroom.html" aria-current="page">Actualités</a></li>
+        <!-- Replace # with the link to the media kit (.zip): logos, colours, app screenshots, photos -->
+        <li><a href="#">Kit média</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="careers.html">Carrières</a></li>
+        <li><a href="terms.html">Conditions d'utilisation</a></li>
+        <li><a href="privacy.html">Avis de confidentialité</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="nrf-2">
+      <p class="nr-footer-h" id="nrf-2">Suis-nous sur</p>
+      <ul>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">TikTok</a></li>
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">LinkedIn</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="nr-wrap"><p class="nr-copy">© 2026 Bimoh Ltd · Société enregistrée en Angleterre et au pays de Galles</p></div>
+</footer>
+
+<script src="../js/main.js?v=68" defer></script>
+</body>
+</html>

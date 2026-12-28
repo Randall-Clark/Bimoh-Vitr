@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <!-- Langue : renvoie vers la version anglaise si le visiteur l'a choisie -->
+  <script>(function(){try{if(localStorage.getItem("bimoh-lang")==="en")location.replace("../"+location.pathname.split("/").pop()+location.search+location.hash);}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bimoh — Trouve ta boutique</title>
+  <meta name="description" content="Trouve les boutiques, artisans et commerçants près de chez toi. Commande en quelques clics, paie simplement et suis ta livraison.">
+  <link rel="alternate" hreflang="en" href="https://bimoh.app/index.html">
+  <link rel="alternate" hreflang="fr" href="https://bimoh.app/fr/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://bimoh.app/index.html">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css?v=68">
+</head>
+<body>
+
+<a class="skip" href="#content">Aller au contenu</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="nav-actions">
+      <div class="lang-switch has-menu">
+        <button class="menu-btn lang-btn" aria-expanded="false" aria-controls="menu-lang" aria-label="Changer de langue, langue actuelle : français">
+          <svg class="globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.8 5.2 3.8 8.5s-1.2 6.1-3.8 8.5c-2.6-2.4-3.8-5.2-3.8-8.5s1.2-6.1 3.8-8.5z"/></svg>
+          FR <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg>
+        </button>
+        <ul class="menu menu--right" id="menu-lang">
+          <li><a href="../index.html" lang="en" hreflang="en">English</a></li>
+          <li><a href="index.html" lang="fr" hreflang="fr" aria-current="true">Français</a></li>
+        </ul>
+      </div>
+      <a href="#download" class="btn btn-ink header-cta">
+        <span class="cta-full">Télécharger l'application</span>
+        <span class="cta-short">Télécharger</span>
+        <svg class="dl" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+
+  <!-- ============ 1. HERO : image plein fond + recherche ============ -->
+  <section id="search" class="hero" aria-labelledby="hero-title">
+    <h2 class="sr">Bimoh</h2>
+    <div class="ph hero-bg">
+      <img src="../assets/img/fond.jpg" alt="" fetchpriority="high">
+    </div>
+
+    <div class="hero-inner">
+      <img class="hero-logo" src="../assets/logo/bimoh-logo-horizontal-blanc.svg" alt="" width="150" height="40">
+      <h1 id="hero-title">Trouver ce dont vous avez besoin sur Bimoh</h1>
+      <p class="hero-sub">Mode, beauté, cuisine, fait-main, services&nbsp;: découvrez tout ce qui se fait et se vend près de chez vous.</p>
+
+      <div class="hero-actions">
+        <a href="#download" class="btn btn-ink btn-lg">
+          <svg class="dl" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></svg>
+          Télécharger l'application
+        </a>
+        <a href="partners.html" class="btn btn-lg">
+          <svg class="dl" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 6.5 4 3h8l1.5 3.5M2.5 6.5h11M2.5 6.5v6.5h11V6.5M6.5 13v-3.5h3V13"/></svg>
+          Devenir partenaire
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 2. TROIS PORTES D'ENTRÉE ============ -->
+  <section id="join" class="paths" aria-label="Rejoindre Bimoh">
+    <div class="wrap paths-grid">
+      <article class="path">
+        <div class="ph ph--illus"><img src="../assets/img/pilote.png" alt="" width="512" height="512"></div>
+        <h2>Devenir un <br>Pilote</h2>
+        <p>Inscris-toi comme livreur et commence à gagner de l'argent, dès aujourd'hui. C'est facile !</p>
+        <a href="riders.html" class="link-arrow">Commencer à gagner de l'argent <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      </article>
+      <article class="path">
+        <div class="ph ph--illus"><img src="../assets/img/store.png" alt="" width="512" height="512"></div>
+        <h2>Lancez votre commerce</h2>
+        <p>Attirez de nouveaux clients et faites décoller vos ventes</p>
+        <a href="partners.html" class="link-arrow">S'inscrire sur Bimoh <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      </article>
+      <article class="path">
+        <div class="ph ph--illus"><img src="../assets/img/mobile.png" alt="" width="512" height="512"></div>
+        <h2>Vivre l'expérience Bimoh</h2>
+        <p>Découvre les commerçants et entrepreneurs près de chez toi ou ailleurs, et commande ce dont tu as besoin en quelques clics.</p>
+        <a href="#download" class="link-arrow">Obtenir l'application <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 3. BONS PLANS + SERVICES ============ -->
+  <section id="deals" class="feature feature--wide feature--overlap-down" aria-labelledby="deals-title">
+    <div class="wrap feature-row">
+      <div class="feature-copy">
+        <h2 id="deals-title">Tous les bons plans dans ton téléphone</h2>
+        <p class="kicker">Explore les boutiques près de chez toi, profite des nouveautés et des meilleures offres en direct, et valide ta commande en quelques secondes — fini l'attente en message privé.</p>
+        <a href="#download" class="btn">Explorer les boutiques</a>
+      </div>
+      <div class="ph ph--feature"><img src="../assets/img/maneating.jpg" alt="" width="1080" height="1350"></div>
+    </div>
+  </section>
+
+  <section id="services" class="feature feature--rose feature--wide feature--overlap-up" aria-labelledby="services-title">
+    <div class="wrap feature-row feature-row--rev">
+      <div class="ph ph--feature"><img src="../assets/img/mamyfun.jpg" alt="" width="1080" height="1350"></div>
+      <div class="feature-copy">
+        <h2 id="services-title">Le Top des services à la demande</h2>
+        <p class="kicker">Coiffure, couture sur mesure, entretien, réparation, traiteur ou cours particuliers… Retrouve des entrepreneurs qualifiés sur Bimoh. Planifie un créneau à l'avance pour tes projets ou réserve un pro disponible immédiatement en cas d'urgence.</p>
+        <a href="#download" class="btn">Trouver un service</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4. SHOP BAND ============ -->
+  <section id="artisans" class="wheel-band" aria-labelledby="wheel-title">
+    <div class="wrap">
+      <h2 id="wheel-title">Tes boutiques et artisans préférés désormais sur Bimoh</h2>
+      <p>Couturières, cuisinières, coiffeurs, créatrices : les talents de ton quartier t'attendent dans l'application.</p>
+    </div>
+
+    <!-- Shop band: big cards that slide slowly from right to left (pause on hover).
+         To add a shop, copy a <figure> line (portrait photo 3:4, at least 700 px wide). The script duplicates the cards for a seamless loop. -->
+    <div class="shop-band" aria-label="Boutiques sur Bimoh">
+      <div class="shop-band-track">
+          <figure class="shop-card"><img src="../assets/img/bshop.jpg" alt="" loading="lazy"><figcaption class="shop-tag">#chez-lea</figcaption></figure>
+          <figure class="shop-card"><img src="../assets/img/bshop0.jpg" alt="" loading="lazy"><figcaption class="shop-tag">#atelier-koffi</figcaption></figure>
+          <figure class="shop-card"><img src="../assets/img/bshop1.jpg" alt="" loading="lazy"><figcaption class="shop-tag">#mama-cuisine</figcaption></figure>
+          <figure class="shop-card"><img src="../assets/img/bshop2.jpg" alt="" loading="lazy"><figcaption class="shop-tag">#karite-d-or</figcaption></figure>
+          <figure class="shop-card"><img src="../assets/img/bshop3.jpg" alt="" loading="lazy"><figcaption class="shop-tag">#perles-d-ama</figcaption></figure>
+          <figure class="shop-card"><img src="../assets/img/bshop4.jpg" alt="" loading="lazy"><figcaption class="shop-tag">#sika-deco</figcaption></figure>
+          <figure class="shop-card"><img src="../assets/img/bshop5.jpg" alt="" loading="lazy"><figcaption class="shop-tag">#cleanexpress</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wheel-actions">
+      <a href="#download" class="btn">
+        Télécharger l'application
+        <svg class="dl" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ 5. CÔTÉ CLIENT ============ -->
+  <section id="customers" class="perks" aria-labelledby="perks-title">
+    <div class="wrap">
+      <h2 id="perks-title">Avec Bimoh, acheter devient simple</h2>
+      <ul class="perks-grid">
+        <li class="perk">
+          <span class="perk-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4.5v10l2.6-2.2 2 4.7 2.2-1-2-4.6H17z"/><path d="M5 9H3M6.2 5.2 4.8 3.8M9 3V1.5"/></svg></span>
+          <h3>Commande en quelques clics</h3>
+          <p>Produits, tailles et stock sont affichés. Tu choisis et tu commandes, sans DM ni « c'est combien&nbsp;? ».</p>
+        </li>
+        <li class="perk">
+          <span class="perk-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5v-8h8l9 9-8 8z"/><circle cx="8" cy="8.5" r="1.4"/></svg></span>
+          <h3>Des prix clairs</h3>
+          <p>Le prix du produit et les frais de livraison s'affichent avant que tu valides. Pas de surprise.</p>
+        </li>
+        <li class="perk">
+          <span class="perk-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h3"/></svg></span>
+          <h3>Des paiements faciles</h3>
+          <p>Mobile Money, carte bancaire ou <strong>paiement à la livraison*</strong>&nbsp;: tu paies comme tu préfères.</p>
+          <p class="fineprint">*Selon les boutiques. Conditions applicables. <a href="terms.html">Voir les conditions</a></p>
+        </li>
+        <li class="perk">
+          <span class="perk-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></span>
+          <h3>Une livraison rapide et sûre</h3>
+          <p>Chaque commande a son suivi, de la préparation jusqu'à la remise entre tes mains.</p>
+        </li>
+        <li class="perk">
+          <span class="perk-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <h3>Ton argent et tes données protégées</h3>
+          <p>Ton paiement est conservé en sécurité et n'est transféré au marchand qu'une fois ton colis bien reçu.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ 6. PILOTES & ENTREPRISES ============ -->
+  <section id="opportunities" class="opps" aria-labelledby="opps-title">
+    <h2 id="opps-title" class="opps-title wrap">Plus d'opportunités business avec Bimoh</h2>
+
+    <div id="rider" class="feature feature--wide feature--landscape feature--overlap-down">
+      <div class="wrap feature-row">
+        <div class="feature-copy">
+          <h2>Deviens pilote et <br>Gagne de l'argent</h2>
+          <p>Récupère les commandes chez les commerçants près de chez toi et livre-les aux clients. Tu choisis quand tu roules, l'application t'indique le trajet.</p>
+          <a href="riders.html" class="btn">Devenir pilote</a>
+        </div>
+        <div class="ph ph--feature"><img src="../assets/img/bimobag.jpeg" alt="" width="1500" height="1000"></div>
+      </div>
+    </div>
+
+    <div id="businesses" class="feature feature--rose feature--wide feature--landscape feature--overlap-up">
+      <div class="wrap feature-row feature-row--rev">
+        <div class="ph ph--feature"><img src="../assets/img/biswoman.jpg" alt="" width="1500" height="1000"></div>
+        <div class="feature-copy">
+          <h2>Fais grandir ton commerce avec Bimoh</h2>
+          <ul class="checks">
+            <li>Une boutique en ligne prête en quelques minutes</li>
+            <li>Une seule adresse à partager&nbsp;: <span class="nowrap"><strong>bimoh.app/#ta-boutique</strong></span></li>
+            <li>Toutes tes commandes au même endroit&nbsp;: produit, quantité, adresse</li>
+            <li>Paiements et livraisons suivis pour chaque commande</li>
+          </ul>
+          <a href="partners.html" class="btn">Devenir partenaire</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 7. FAQ ============ -->
+  <section id="aide" class="faq" aria-labelledby="faq-title">
+    <div class="wrap faq-wrap">
+      <h2 id="faq-title">Questions fréquentes</h2>
+      <div class="faq-list">
+        <details name="faq">
+          <summary>C'est quoi, Bimoh ?</summary>
+          <div class="faq-a"><p>Bimoh te permet de trouver les boutiques, artisans et commerçants près de chez toi, et de commander chez eux en quelques clics. Côté vendeur, Bimoh permet d'ouvrir ta petite boutique en ligne <strong>gratuitement</strong> et de la partager avec un simple lien. Des frais s'appliquent ensuite sur tes ventes.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Comment passer une commande ?</summary>
+          <div class="faq-a"><p>Ouvre la boutique depuis l'application ou depuis son lien (par exemple bimoh.app/#chez-lea), choisis tes produits, la taille ou la quantité, puis valide. Pas besoin d'écrire au vendeur en message privé.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Comment je paie ma commande ?</summary>
+          <div class="faq-a"><p>Selon ce que la boutique propose&nbsp;: Mobile Money, carte bancaire ou paiement à la livraison. Les moyens disponibles s'affichent avant que tu valides.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Comment suivre ma livraison ?</summary>
+          <div class="faq-a"><p>Chaque commande a son suivi dans l'application, de la préparation jusqu'à la remise. Tu sais toujours où en est ton colis.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Combien coûte l'ouverture d'une boutique ?</summary>
+          <div class="faq-a"><p>Ouvrir ta boutique sur Bimoh est <strong>gratuit</strong>.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Est-ce que j'ai besoin d'un site web pour vendre ?</summary>
+          <div class="faq-a"><p>Non. Ton lien Bimoh est ta boutique. Si tu as déjà un site, tu peux simplement y ajouter ce lien.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Puis-je changer l'adresse de ma boutique ?</summary>
+          <div class="faq-a"><p>Oui, depuis les réglages. L'ancienne adresse redirige vers la nouvelle pendant un moment, pour que personne ne se perde.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Comment contacter le service client ?</summary>
+          <div class="faq-a"><p>Écris-nous à <a href="mailto:support@bimoh.app">support@bimoh.app</a> ou depuis l'onglet Aide de l'application.</p></div>
+        </details>
+      </div>
+      <p class="faq-more">Tu ne trouves pas ta réponse&nbsp;? <a href="mailto:support@bimoh.app">Écris-nous</a></p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer" id="download">
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <a href="index.html" aria-label="Bimoh, accueil"><img src="../assets/logo/bimoh-logo-horizontal-blanc.svg" alt="Bimoh" width="124" height="34"></a>
+      <!-- Replace # with the App Store / Google Play links -->
+      <div class="stores">
+        <a href="#" class="store-badge" aria-label="Télécharger dans l'App Store"><img src="../assets/img/app-store-badge.png" alt="Télécharger dans l'App Store" height="44"></a>
+        <a href="#" class="store-badge" aria-label="Disponible sur Google Play"><img src="../assets/img/google-play-badge.png" alt="Disponible sur Google Play" height="44"></a>
+      </div>
+    </div>
+    <nav class="footer-cols" aria-label="Pied de page">
+      <div>
+        <p class="fh">Découvrir</p>
+        <ul><li><a href="discover.html#shops">Boutiques</a></li><li><a href="discover.html#services">Services</a></li></ul>
+      </div>
+      <div>
+        <p class="fh">Rejoindre</p>
+        <ul><li><a href="partners.html">Devenir partenaire</a></li><li><a href="riders.html">Devenir pilote</a></li></ul>
+      </div>
+      <div>
+        <p class="fh">Bimoh</p>
+        <ul><li><a href="about.html">À propos</a></li><li><a href="careers.html">Carrières</a></li><li><a href="newsroom.html">Actualités</a></li></ul>
+      </div>
+      <div>
+        <p class="fh">Besoin d'aide ?</p>
+        <ul><li><a href="help.html#contact">Nous contacter</a></li><li><a href="help.html#help-center">Centre d'aide</a></li><li><a href="help.html#safety">Sécurité</a></li><li><a href="help.html#report">Signaler un problème</a></li></ul>
+      </div>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 Bimoh Ltd · Société enregistrée en Angleterre et au pays de Galles</p>
+    <p class="legal"><a href="terms.html">Conditions</a><a href="privacy.html">Confidentialité</a></p>
+    <ul class="socials">
+      <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6" fill="currentColor"/></svg></a></li>
+      <li><a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M14 4v10.5a3.5 3.5 0 1 1-3.5-3.5M14 4c.5 2.6 2.2 4 5 4.2"/></svg></a></li>
+      <li><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14.5 8H16V5h-2a3.5 3.5 0 0 0-3.5 3.5V11H8v3h2.5v6h3v-6H16l.5-3h-3V9a1 1 0 0 1 1-1z"/></svg></a></li>
+      <li><a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M5 19l1.2-3.6A7.5 7.5 0 1 1 9 18.2z"/><path d="M9.5 9.5c.3 2 2.3 4 4.5 4.6l1-1.2-1.6-.8-.6.7c-.9-.4-1.6-1.1-2-2l.7-.6-.8-1.6z"/></svg></a></li>
+    </ul>
+    <p class="lang">Français</p>
+  </div>
+</footer>
+
+<script src="../js/main.js?v=68" defer></script>
+</body>
+</html>
