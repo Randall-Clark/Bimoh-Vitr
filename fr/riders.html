@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <!-- Langue : renvoie vers la version anglaise si le visiteur l'a choisie -->
+  <script>(function(){try{if(localStorage.getItem("bimoh-lang")==="en")location.replace("../"+location.pathname.split("/").pop()+location.search+location.hash);}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Devenir pilote — Bimoh</title>
+  <meta name="description" content="Deviens pilote Bimoh : livre les commandes des commerçants de ton quartier, à ton rythme, et gagne de l'argent.">
+  <link rel="alternate" hreflang="en" href="https://bimoh.app/riders.html">
+  <link rel="alternate" hreflang="fr" href="https://bimoh.app/fr/riders.html">
+  <link rel="alternate" hreflang="x-default" href="https://bimoh.app/riders.html">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css?v=68">
+</head>
+<body class="page-pilotes">
+
+<a class="skip" href="#content">Aller au contenu</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header site-header--solid site-header--overlay">
+  <div class="header-inner">
+    <a href="index.html" class="brand" aria-label="Bimoh, accueil">
+      <img src="../assets/logo/bimoh-logo-horizontal-degrade-2.svg" alt="Bimoh" width="132" height="36">
+    </a>
+    <div class="nav-actions">
+      <div class="lang-switch has-menu">
+        <button class="menu-btn lang-btn" aria-expanded="false" aria-controls="menu-lang" aria-label="Changer de langue, langue actuelle : français">
+          <svg class="globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.8 5.2 3.8 8.5s-1.2 6.1-3.8 8.5c-2.6-2.4-3.8-5.2-3.8-8.5s1.2-6.1 3.8-8.5z"/></svg>
+          FR <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg>
+        </button>
+        <ul class="menu menu--right" id="menu-lang">
+          <li><a href="../riders.html" lang="en" hreflang="en">English</a></li>
+          <li><a href="riders.html" lang="fr" hreflang="fr" aria-current="true">Français</a></li>
+        </ul>
+      </div>
+      <a href="#signup" class="btn btn-ink header-cta">S'inscrire</a>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+
+  <!-- ============ 1. HERO VIDÉO + INSCRIPTION ============ -->
+  <section class="rider-hero" aria-labelledby="rider-title">
+    <div class="rider-media" aria-hidden="true">
+      <!-- Vidéo de fond : place ton fichier dans assets/video/pilotes.mp4 (et une image d'attente assets/img/pilotes-poster.jpg).
+           Conseillé : 1920 × 1080, 10–20 s en boucle, sans son, moins de 8 Mo. -->
+      <video class="rider-video" autoplay muted loop playsinline preload="metadata" poster="../assets/img/pilotes-poster.jpg">
+        <source src="../assets/video/pilotes.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="wrap rider-row">
+      <div class="rider-copy">
+        <h1 id="rider-title">Gagnez plus en roulant</h1>
+        <p>Choisis quand tu livres, suis tes gains dans l'application et commence en quelques étapes seulement.</p>
+      </div>
+
+      <!-- Formulaire : envoie vers la page d'inscription (adresse à adapter quand le service sera prêt) -->
+      <form id="signup" class="rider-form" data-form="riders" action="https://bimoh.app/riders" method="get">
+        <h2>Commence à livrer avec Bimoh</h2>
+        <div class="rf-field">
+          <label for="rf-email">Adresse e-mail</label>
+          <input id="rf-email" name="email" type="email" autocomplete="email" placeholder="Ton adresse e-mail" required>
+        </div>
+        <div class="rf-field">
+          <label for="rf-tel">Numéro de téléphone</label>
+          <div class="rf-phone">
+            <div class="rf-cc">
+              <input type="hidden" name="indicatif" value="+229">
+              <button type="button" class="rf-cc-btn" aria-haspopup="listbox" aria-expanded="false" aria-controls="rf-cc-list" aria-label="Indicatif du pays : Bénin +229">
+                <span class="flag flag--bj"></span><span class="cc-val">+229</span>
+              </button>
+              <ul class="rf-cc-list" id="rf-cc-list" role="listbox" aria-label="Indicatif du pays" tabindex="-1" hidden>
+                <li role="option" id="cc-bj" data-code="+229" data-flag="bj" data-cities="Cotonou|Porto-Novo|Abomey-Calavi|Parakou|Bohicon|Ouidah" aria-selected="true"><span class="flag flag--bj"></span><span class="cc-name">Bénin</span><span class="cc-code">+229</span></li>
+                <li role="option" id="cc-tg" data-code="+228" data-flag="tg" data-cities="Lomé|Kara|Sokodé|Kpalimé|Atakpamé" aria-selected="false"><span class="flag flag--tg"></span><span class="cc-name">Togo</span><span class="cc-code">+228</span></li>
+                <li role="option" id="cc-ci" data-code="+225" data-flag="ci" data-cities="Abidjan|Bouaké|Yamoussoukro|San-Pédro|Daloa|Korhogo" aria-selected="false"><span class="flag flag--ci"></span><span class="cc-name">Côte d'Ivoire</span><span class="cc-code">+225</span></li>
+                <li role="option" id="cc-sn" data-code="+221" data-flag="sn" data-cities="Dakar|Thiès|Saint-Louis|Touba|Rufisque|Mbour" aria-selected="false"><span class="flag flag--sn"></span><span class="cc-name">Sénégal</span><span class="cc-code">+221</span></li>
+              </ul>
+            </div>
+            <input id="rf-tel" name="telephone" type="tel" autocomplete="tel-national" placeholder="Ton numéro" required>
+          </div>
+        </div>
+        <div class="rf-field rf-ville">
+          <label for="rf-city">Ville</label>
+          <div class="rf-city">
+            <input id="rf-city" name="ville" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="rf-city-list" autocomplete="off" placeholder="Choisis ta ville" required>
+            <div class="rf-city-list" id="rf-city-list" role="listbox" aria-label="Villes" hidden></div>
+          </div>
+        </div>
+        <p class="rf-legal">En t'inscrivant, tu confirmes avoir lu et compris notre <a href="privacy.html">politique de confidentialité</a>.</p>
+        <button type="submit" class="btn btn-ink btn-lg rf-submit">S'inscrire maintenant</button>
+        <p data-form-status></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ 2. LA LIBERTÉ DE GAGNER À TA FAÇON ============ -->
+  <section class="freedom" aria-labelledby="freedom-title">
+    <div class="wrap">
+      <h2 id="freedom-title">Gagne selon ton emploi du temps</h2>
+      <p class="freedom-lead">Livre selon tes disponibilités, que ce soit quelques heures dans la semaine ou tous les jours. Avec Bimoh, tu roules à ton rythme et tu gagnes de l'argent à chaque livraison, près de chez toi.</p>
+      <div class="freedom-grid">
+        <div class="freedom-item">
+          <img class="freedom-ico" src="../assets/icon/money.png" alt="" width="48" height="48" loading="lazy">
+          <h3>Des gains clairs</h3>
+          <p>Chaque course effectuée est rémunérée.</p>
+        </div>
+        <div class="freedom-item">
+          <img class="freedom-ico" src="../assets/icon/calendar.png" alt="" width="48" height="48" loading="lazy">
+          <h3>Des horaires libres</h3>
+          <p>Moto, vélo électrique ou voiture&nbsp;: tu te connectes quand tu veux et tu t'arrêtes quand tu veux.</p>
+        </div>
+        <div class="freedom-item">
+          <img class="freedom-ico" src="../assets/icon/pin.png" alt="" width="48" height="48" loading="lazy">
+          <h3>Ton quartier, tes trajets</h3>
+          <p>Bimoh t'indique où récupérer la commande et où la livrer, au plus près de chez toi.</p>
+        </div>
+        
+        <div class="freedom-item">
+          <img class="freedom-ico" src="../assets/icon/support.png" alt="" width="48" height="48" loading="lazy">
+          <h3>Une équipe pour t'aider</h3>
+          <p>Un souci sur la route avec l'application&nbsp;? L'équipe Bimoh est là pour te répondre.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3. PROCESS D'INSCRIPTION ============ -->
+  <section class="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <p class="process-eyebrow">Inscription</p>
+      <h2 id="process-title">4 étapes simples pour démarrer</h2>
+      <p class="process-lead">Un parcours clair, du début à la fin, pour être prêt à rouler rapidement.</p>
+      <!-- Illustrations : PNG à fond transparent, environ 1000 × 1000 px -->
+      <div class="process-grid">
+        <article class="pstep">
+          <div class="ph pstep-img pstep-img--1"><img src="../assets/img/register1.png" alt="" width="800" height="800"></div>
+          <p class="pstep-n">Étape 1</p>
+          <h3>Inscris-toi</h3>
+          <p>Indique ton nom, ta ville et ton numéro de téléphone pour soumettre ta demande. Ça ne prend que quelques minutes.</p>
+        </article>
+        <article class="pstep">
+          <div class="ph pstep-img pstep-img--2"><img src="../assets/img/register2.png" alt="" width="800" height="800"></div>
+          <p class="pstep-n">Étape 2</p>
+          <h3>Envoie tes documents</h3>
+          <p>Ajoute une pièce d'identité valide et les documents demandés, en photos nettes et lisibles, afin d'être rattaché à une agence partenaire près de chez toi.</p>
+        </article>
+        <article class="pstep">
+          <div class="ph pstep-img pstep-img--3"><img src="../assets/img/register3.png" alt="" width="800" height="800"></div>
+          <p class="pstep-n">Étape 3</p>
+          <h3>Récupère ton kit</h3>
+          <p>Une fois ton profil validé, tu reçois les instructions pour obtenir ton sac Bimoh et ton équipement.</p>
+        </article>
+        <article class="pstep">
+          <div class="ph pstep-img pstep-img--4"><img src="../assets/img/register4.png" alt="" width="800" height="800"></div>
+          <p class="pstep-n">Étape 4</p>
+          <h3>Commence à livrer</h3>
+          <p>Aucune application à télécharger : reçois tes courses directement sur WhatsApp, livre le client et valide la remise en un clic. C'est parti !</p>
+          <a href="#signup" class="btn btn-ink btn-sm">S'inscrire</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4. CE QU'IL TE FAUT ============ -->
+  <section class="section section--rose">
+    <div class="wrap split">
+      <div>
+        <h2>Ce qu'il te faut pour commencer</h2>
+        <p>Les conditions exactes peuvent varier selon ta ville.</p>
+        <ul class="checks">
+          <li>Avoir au moins 21 ans</li>
+          <li>Une pièce d'identité valide</li>
+          <li>Un permis de conduire depuis au moins 1 an</li>
+          <li>Un moyen de déplacement&nbsp;: moto, vélo électrique ou voiture</li>
+          <li>Un smartphone avec une connexion internet</li>
+        </ul>
+        <a href="#signup" class="btn">S'inscrire</a>
+        <p class="fineprint">*Inscription soumise à validation. Conditions applicables. <a href="terms.html">Voir les conditions</a></p>
+      </div>
+      <div class="split-media split-media--badge"><img src="../assets/img/certified.png" alt="" width="1024" height="1024" loading="lazy"></div>
+    </div>
+  </section>
+
+  <!-- ============ 5. BANDE IMAGE ============ -->
+  <section class="join-band" aria-labelledby="join-title">
+    <div class="join-media ph"><img src="../assets/img/joins-us.jpg" alt="Panneau Bimoh « Tout commence avec vous ! » dans la rue" width="1313" height="736" loading="lazy"></div>
+  </section>
+
+  <!-- ============ 6. FAQ PILOTES ============ -->
+  <section class="section section--cream faq">
+    <div class="wrap faq-wrap">
+      <h2>Questions fréquentes</h2>
+      <div class="faq-list">
+        <details name="faq">
+          <summary>Quelles sont les conditions pour devenir pilote ?</summary>
+          <div class="faq-a"><p>Tu dois avoir au moins 21 ans, une pièce d'identité valide, un permis de conduire d'au moins 1 an, un moyen de déplacement et un smartphone avec une connexion internet. Les conditions peuvent varier selon ta ville.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Avec quel véhicule puis-je livrer ?</summary>
+          <div class="faq-a"><p>Tu peux livrer à moto, à vélo électrique ou en voiture.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Combien de temps prend l'inscription ?</summary>
+          <div class="faq-a"><p>Le formulaire ne prend que quelques minutes. Ton profil est ensuite vérifié, en général sous 1 à 3 jours, avant que tu puisses livrer.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Est-ce que je choisis mes horaires ?</summary>
+          <div class="faq-a"><p>Oui. Tu te connectes quand tu veux et tu t'arrêtes quand tu veux, que ce soit quelques heures dans la semaine ou tous les jours.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Comment suis-je payé ?</summary>
+          <div class="faq-a"><p>Chaque course effectuée est rémunérée. Tes gains te sont versés directement par l'agence de livraison partenaire à laquelle tu es rattaché, selon ses propres modalités</p></div>
+        </details>
+        <details name="faq">
+          <summary>Dans quelles villes Bimoh recrute-t-il des pilotes ?</summary>
+          <div class="faq-a"><p>Bimoh recrute au Bénin, au Togo, en Côte d'Ivoire et au Sénégal. Choisis ta ville dans le formulaire d'inscription. [À vérifier : villes ouvertes.]</p></div>
+        </details>
+        <details name="faq">
+          <summary>Qui contacter en cas de problème ?</summary>
+          <div class="faq-a"><p>Un souci sur la route avec l'application ? L'équipe Bimoh est là pour t'aider : <a href="help.html#contact">contacte-nous</a>.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer" id="download">
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <a href="index.html" aria-label="Bimoh, accueil"><img src="../assets/logo/bimoh-logo-horizontal-blanc.svg" alt="Bimoh" width="124" height="34"></a>
+      <!-- Replace # with the App Store / Google Play links -->
+      <div class="stores">
+        <a href="#" class="store-badge" aria-label="Télécharger dans l'App Store"><img src="../assets/img/app-store-badge.png" alt="Télécharger dans l'App Store" height="44"></a>
+        <a href="#" class="store-badge" aria-label="Disponible sur Google Play"><img src="../assets/img/google-play-badge.png" alt="Disponible sur Google Play" height="44"></a>
+      </div>
+    </div>
+    <nav class="footer-cols" aria-label="Pied de page">
+      <div>
+        <p class="fh">Découvrir</p>
+        <ul><li><a href="discover.html#shops">Boutiques</a></li><li><a href="discover.html#services">Services</a></li></ul>
+      </div>
+      <div>
+        <p class="fh">Rejoindre</p>
+        <ul><li><a href="partners.html">Devenir partenaire</a></li><li><a href="riders.html">Devenir pilote</a></li></ul>
+      </div>
+      <div>
+        <p class="fh">Bimoh</p>
+        <ul><li><a href="about.html">À propos</a></li><li><a href="careers.html">Carrières</a></li><li><a href="newsroom.html">Actualités</a></li></ul>
+      </div>
+      <div>
+        <p class="fh">Besoin d'aide ?</p>
+        <ul><li><a href="help.html#contact">Nous contacter</a></li><li><a href="help.html#help-center">Centre d'aide</a></li><li><a href="help.html#safety">Sécurité</a></li><li><a href="help.html#report">Signaler un problème</a></li></ul>
+      </div>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 Bimoh Ltd · Société enregistrée en Angleterre et au pays de Galles</p>
+    <p class="legal"><a href="terms.html">Conditions</a><a href="privacy.html">Confidentialité</a></p>
+    <ul class="socials">
+      <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6" fill="currentColor"/></svg></a></li>
+      <li><a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M14 4v10.5a3.5 3.5 0 1 1-3.5-3.5M14 4c.5 2.6 2.2 4 5 4.2"/></svg></a></li>
+      <li><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14.5 8H16V5h-2a3.5 3.5 0 0 0-3.5 3.5V11H8v3h2.5v6h3v-6H16l.5-3h-3V9a1 1 0 0 1 1-1z"/></svg></a></li>
+      <li><a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M5 19l1.2-3.6A7.5 7.5 0 1 1 9 18.2z"/><path d="M9.5 9.5c.3 2 2.3 4 4.5 4.6l1-1.2-1.6-.8-.6.7c-.9-.4-1.6-1.1-2-2l.7-.6-.8-1.6z"/></svg></a></li>
+    </ul>
+    <p class="lang">Français</p>
+  </div>
+</footer>
+
+<script src="../js/main.js?v=68" defer></script>
+</body>
+</html>

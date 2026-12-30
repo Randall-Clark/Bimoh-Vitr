@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Language: sends visitors who chose French, or whose phone is set to French (first visit), to the French version in /fr/ -->
+  <script>(function(){try{var v=localStorage.getItem("bimoh-lang");if(!v){var l=(navigator.languages&&navigator.languages[0])||navigator.language||"";if(/^fr\b/i.test(l)){v="fr";localStorage.setItem("bimoh-lang",v);}}if(v==="fr")location.replace("fr/"+location.pathname.split("/").pop()+location.search+location.hash);}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Careers — Bimoh</title>
+  <meta name="description" content="Join Bimoh and help improve the lives and activities of millions of users worldwide. Explore open positions.">
+  <link rel="alternate" hreflang="en" href="https://bimoh.app/careers.html">
+  <link rel="alternate" hreflang="fr" href="https://bimoh.app/fr/careers.html">
+  <link rel="alternate" hreflang="x-default" href="https://bimoh.app/careers.html">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css?v=68">
+</head>
+<body class="page-careers">
+
+<a class="skip" href="#content">Skip to content</a>
+
+<!-- ============ HEADER (fixed, white) ============ -->
+<header class="site-header site-header--solid site-header--white">
+  <div class="header-inner">
+    <a href="index.html" class="brand brand--careers" aria-label="Bimoh Careers, home">
+      <img src="assets/logo/bimoh-logo-horizontal.svg" alt="Bimoh" width="132" height="36">
+      <span class="brand-tag">Careers</span>
+    </a>
+    <div class="nav-actions">
+      <div class="lang-switch has-menu">
+        <button class="menu-btn lang-btn" aria-expanded="false" aria-controls="menu-lang" aria-label="Change language, current language: English">
+          <svg class="globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.8 5.2 3.8 8.5s-1.2 6.1-3.8 8.5c-2.6-2.4-3.8-5.2-3.8-8.5s1.2-6.1 3.8-8.5z"/></svg>
+          EN <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg>
+        </button>
+        <ul class="menu menu--right" id="menu-lang">
+          <li><a href="careers.html" lang="en" hreflang="en" aria-current="true">English</a></li>
+          <li><a href="fr/careers.html" lang="fr" hreflang="fr">Français</a></li>
+        </ul>
+      </div>
+      <a href="#jobs" class="btn btn-ink header-cta">Explore jobs</a>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+
+  <!-- ============ 1. HERO + SCROLLING PHOTO WALL ============ -->
+  <section class="careers-hero" aria-labelledby="careers-title">
+    <div class="wrap careers-hero-row">
+      <div class="careers-hero-copy">
+        <h1 id="careers-title">Want to be part of something big?</h1>
+        <p>Join us and help improve the lives and activities of millions of users worldwide.</p>
+        <a href="#jobs" class="btn btn-ink btn-lg">Explore jobs</a>
+      </div>
+
+      <!-- Photo wall: 3 columns. Columns 1 and 3 scroll up, column 2 scrolls down.
+           Photos: assets/img/p1.jpg to p9.jpg (to change one, replace the file or the src).
+           Any format works (the photo is cropped to fit); at least 600 px wide.
+           The script duplicates each column automatically for a seamless loop. -->
+      <div class="mosaic" aria-hidden="true">
+        <div class="mosaic-col mosaic-col--up">
+          <div class="mosaic-track">
+            <figure class="ph mosaic-tile t-m"><img src="assets/img/p1.jpg" alt="" loading="lazy"></figure>
+            <figure class="ph mosaic-tile t-l"><img src="assets/img/p2.jpg" alt="" loading="lazy"></figure>
+            <figure class="ph mosaic-tile t-s"><img src="assets/img/p3.jpg" alt="" loading="lazy"></figure>
+          </div>
+        </div>
+        <div class="mosaic-col mosaic-col--down">
+          <div class="mosaic-track">
+            <figure class="ph mosaic-tile t-s"><img src="assets/img/p4.jpg" alt="" loading="lazy"></figure>
+            <figure class="ph mosaic-tile t-xl"><img src="assets/img/p5.jpg" alt="" loading="lazy"></figure>
+            <figure class="ph mosaic-tile t-m"><img src="assets/img/p6.jpg" alt="" loading="lazy"></figure>
+          </div>
+        </div>
+        <div class="mosaic-col mosaic-col--up mosaic-col--slow">
+          <div class="mosaic-track">
+            <figure class="ph mosaic-tile t-l"><img src="assets/img/p7.jpg" alt="" loading="lazy"></figure>
+            <figure class="ph mosaic-tile t-m"><img src="assets/img/p8.jpg" alt="" loading="lazy"></figure>
+            <figure class="ph mosaic-tile t-s"><img src="assets/img/p9.jpg" alt="" loading="lazy"></figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5. OPEN POSITIONS + SEARCH ============ -->
+  <section id="jobs" class="jobs" aria-labelledby="jobs-title">
+    <div class="wrap">
+      <h2 id="jobs-title">Choose your next career with us</h2>
+      <p class="jobs-lead">Search by job title, job ID, location or team.</p>
+
+      <form class="jobs-search" role="search" aria-label="Search jobs">
+        <label for="job-q" class="sr">Job title, keyword or job ID</label>
+        <svg class="jobs-search-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+        <input id="job-q" type="search" placeholder="Search job title, keyword or job ID" autocomplete="off">
+        <label for="job-loc" class="sr">Location</label>
+        <select id="job-loc">
+          <option value="">All locations</option>
+        </select>
+        <label for="job-team" class="sr">Team</label>
+        <select id="job-team">
+          <option value="">All teams</option>
+        </select>
+        <button type="submit" class="jobs-go" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </button>
+      </form>
+
+      <p class="jobs-count" aria-live="polite"></p>
+
+      <!-- One <li> per open position. Fill in data-id, data-location and data-team: the search and the filters read them.
+           Example to copy when a position opens:
+        <li class="job" data-id="BIM-0101" data-location="Cotonou, Benin" data-team="Operations">
+          <a href="#">
+            <span class="job-main"><span class="job-title">Job title</span>
+            <span class="job-meta">BIM-0101 · Operations · Cotonou, Benin · Full-time</span></span>
+            <svg class="job-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </li>
+      -->
+      <ul class="jobs-list"></ul>
+      <p class="jobs-empty" hidden data-none="There are no open positions right now. Check back soon, or send us a spontaneous application below." data-nomatch="No position matches your search. Try another keyword or location."></p>
+
+      <div class="jobs-spontaneous">
+        <p><strong>Don't see the right role?</strong> Send us a spontaneous application with your CV and a few words about what you'd like to do at Bimoh.</p>
+        <!-- Address to verify -->
+        <button type="button" class="btn" data-open="apply-dialog">Apply spontaneously</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VIDEO POP-UP (Life at Bimoh) ============ -->
+
+  <!-- ============ SPONTANEOUS APPLICATION FORM (pop-up) ============ -->
+  <!-- Files (CV, cover letter) need a server to be received: replace the action below
+       with your own endpoint or a form service (Formspree, Getform, Basin…). -->
+  <dialog class="apply-dialog" id="apply-dialog" aria-labelledby="apply-title">
+    <form class="apply-form" data-form="careers" action="https://bimoh.app/careers/apply" method="post" enctype="multipart/form-data">
+      <button type="button" class="apply-close" aria-label="Close" data-close>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <h2 id="apply-title">Spontaneous application</h2>
+      <p class="apply-lead">Tell us about yourself. We read every application.</p>
+      <input type="hidden" name="type" value="spontaneous">
+      <div class="apply-row">
+        <div class="apply-field">
+          <label for="ap-first">First name</label>
+          <input id="ap-first" name="first_name" type="text" autocomplete="given-name" required>
+        </div>
+        <div class="apply-field">
+          <label for="ap-last">Last name</label>
+          <input id="ap-last" name="last_name" type="text" autocomplete="family-name" required>
+        </div>
+      </div>
+      <div class="apply-row">
+        <div class="apply-field">
+          <label for="ap-phone">Phone number</label>
+          <input id="ap-phone" name="phone" type="tel" autocomplete="tel" placeholder="+229 …" required>
+        </div>
+        <div class="apply-field">
+          <label for="ap-email">Email address</label>
+          <input id="ap-email" name="email" type="email" autocomplete="email" required>
+        </div>
+      </div>
+      <div class="apply-field">
+        <span class="apply-label" id="ap-cv-label">CV</span>
+        <label class="apply-file">
+          <input id="ap-cv" name="cv" type="file" accept=".pdf,.doc,.docx" required aria-labelledby="ap-cv-label">
+          <span class="apply-file-btn">Choose a file</span>
+          <span class="apply-file-name" data-empty="PDF or Word, 5 MB max">PDF or Word, 5 MB max</span>
+        </label>
+      </div>
+      <div class="apply-field">
+        <span class="apply-label" id="ap-letter-label">Cover letter</span>
+        <label class="apply-file">
+          <input id="ap-letter" name="cover_letter" type="file" accept=".pdf,.doc,.docx" required aria-labelledby="ap-letter-label">
+          <span class="apply-file-btn">Choose a file</span>
+          <span class="apply-file-name" data-empty="PDF or Word, 5 MB max">PDF or Word, 5 MB max</span>
+        </label>
+      </div>
+      <p class="apply-legal">By applying, you agree that Bimoh may use your information to review your application. See our <a href="privacy.html">Privacy Notice</a>.</p>
+      <p data-form-status></p>
+      <div class="apply-actions">
+        <button type="button" class="btn" data-close>Cancel</button>
+        <button type="submit" class="btn btn-ink">Send my application</button>
+      </div>
+    </form>
+  </dialog>
+
+</main>
+
+<!-- ============ FOOTER (careers, with equal opportunity statement) ============ -->
+<footer class="careers-footer" id="download">
+  <div class="wrap careers-footer-grid">
+    <a href="index.html" class="careers-footer-logo" aria-label="Bimoh, home"><img src="assets/logo/bimoh-logo-horizontal.svg" alt="Bimoh" width="150" height="40"></a>
+
+    <nav class="careers-footer-links" aria-label="Footer">
+      <ul>
+        <li><a href="about.html">About Bimoh</a></li>
+        <li><a href="newsroom.html">Newsroom</a></li>
+        
+        <li><a href="partners.html">Become a partner</a></li>
+        <li><a href="riders.html">Become a rider</a></li>
+      </ul>
+      <ul>
+        <li><a href="help.html#help-center">Help Center</a></li>
+        <li><a href="help.html#contact">Contact us</a></li>
+        <li><a href="terms.html">Terms of service</a></li>
+        <li><a href="privacy.html">Privacy Notice</a></li>
+      </ul>
+    </nav>
+
+    <div class="careers-footer-eeo">
+      <ul class="careers-socials">
+        <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6" fill="currentColor"/></svg></a></li>
+        <li><a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M14 4v10.5a3.5 3.5 0 1 1-3.5-3.5M14 4c.5 2.6 2.2 4 5 4.2"/></svg></a></li>
+        <li><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14.5 8H16V5h-2a3.5 3.5 0 0 0-3.5 3.5V11H8v3h2.5v6h3v-6H16l.5-3h-3V9a1 1 0 0 1 1-1z"/></svg></a></li>
+        <li><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8.5 10.5v5M8.5 8v.2M12 15.5v-5M12 12.8c0-1.4.9-2.3 2-2.3s2 .8 2 2.3v2.7"/></svg></a></li>
+      </ul>
+      <!-- Statement to be reviewed by a lawyer before going live -->
+      <h2 class="eeo-title">We're looking for all kinds of people.</h2>
+      <p>Bimoh is an equal opportunity employer. We make hiring decisions based on skills, experience and potential. All qualified applicants are considered without regard to ethnic origin, color, nationality, religion or belief, sex, pregnancy, gender identity, sexual orientation, age, disability, health condition, marital or family status, or any other characteristic protected by applicable law.</p>
+      <p>If you need an accommodation during the application process, for example because of a disability, email <a href="mailto:careers@bimoh.app?subject=Accommodation%20request">careers@bimoh.app</a> and we'll make sure you can apply on equal terms.</p>
+      <p class="careers-copy">© 2026 Bimoh Ltd. All rights reserved. Registered in England &amp; Wales.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js?v=69" defer></script>
+</body>
+</html>

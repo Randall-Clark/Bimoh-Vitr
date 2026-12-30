@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <!-- Langue : renvoie vers la version anglaise si le visiteur l'a choisie -->
+  <script>(function(){try{if(localStorage.getItem("bimoh-lang")==="en")location.replace("../"+location.pathname.split("/").pop()+location.search+location.hash);}catch(e){}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Centre d'aide — Bimoh</title>
+  <meta name="description" content="Trouve des réponses sur les commandes, les paiements, les boutiques et les livraisons Bimoh, contacte notre service client ou signale un problème.">
+  <link rel="alternate" hreflang="en" href="https://bimoh.app/help.html">
+  <link rel="alternate" hreflang="fr" href="https://bimoh.app/fr/help.html">
+  <link rel="alternate" hreflang="x-default" href="https://bimoh.app/help.html">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css?v=68">
+</head>
+<body class="page-help">
+
+<a class="skip" href="#content">Aller au contenu</a>
+
+<!-- ============ HEADER (fixed, white) ============ -->
+<header class="site-header site-header--solid site-header--white">
+  <div class="header-inner">
+    <a href="index.html" class="brand brand--careers" aria-label="Centre d'aide Bimoh, accueil">
+      <img src="../assets/logo/bimoh-logo-horizontal.svg" alt="Bimoh" width="132" height="36">
+      <span class="brand-tag">Centre d'aide</span>
+    </a>
+    <div class="nav-actions">
+      <div class="lang-switch has-menu">
+        <button class="menu-btn lang-btn" aria-expanded="false" aria-controls="menu-lang" aria-label="Changer de langue, langue actuelle : français">
+          <svg class="globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.8 5.2 3.8 8.5s-1.2 6.1-3.8 8.5c-2.6-2.4-3.8-5.2-3.8-8.5s1.2-6.1 3.8-8.5z"/></svg>
+          FR <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg>
+        </button>
+        <ul class="menu menu--right" id="menu-lang">
+          <li><a href="../help.html" lang="en" hreflang="en">English</a></li>
+          <li><a href="help.html" lang="fr" hreflang="fr" aria-current="true">Français</a></li>
+        </ul>
+      </div>
+      <a href="#download" class="btn btn-ink header-cta">
+        <span class="cta-full">Télécharger l'application</span>
+        <span class="cta-short">Télécharger</span>
+        <svg class="dl" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+
+  <!-- ============ 1. HERO : search + photo ============ -->
+  <section class="hc-hero hc-hero--center" aria-labelledby="hc-title">
+    <div class="hc-hero-panel">
+      <div class="hc-hero-inner">
+        <h1 id="hc-title">Comment pouvons-nous t’aider ?</h1>
+        <form class="hc-search" role="search" aria-label="Rechercher dans le centre d'aide">
+          <label for="hc-q" class="sr">Tape ta question</label>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+          <input id="hc-q" type="search" placeholder="Tape ta question…" autocomplete="off">
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3. BROWSE BY TOPIC ============ -->
+  <section class="hc-topics" aria-labelledby="hc-topics-title">
+    <div class="hc-wrap">
+      <h2 id="hc-topics-title">Parcourir par thème</h2>
+      <div class="hc-topic-grid">
+        <article class="hc-topic">
+          <div class="hc-topic-img"><img src="../assets/img/buyer.png" alt="" width="1024" height="1024" loading="lazy"></div>
+          <div class="hc-topic-body">
+            <h3>Acheter</h3>
+            <ul><li><a href="#faq-order">Passer une commande</a></li><li><a href="#faq-pay">Paiements</a></li><li><a href="#faq-refund">Annulations et remboursements</a></li></ul>
+            <a href="#topic-buying" class="hc-see-all">Tout voir <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+        </article>
+        <article class="hc-topic">
+          <div class="hc-topic-img"><img src="../assets/img/sellers.png" alt="" width="1024" height="1024" loading="lazy"></div>
+          <div class="hc-topic-body">
+            <h3>Vendre</h3>
+            <ul><li><a href="#faq-shop">Ouvrir ta boutique</a></li><li><a href="#faq-cost">Frais et commission</a></li><li><a href="#faq-paid">Être payé</a></li></ul>
+            <a href="#topic-selling" class="hc-see-all">Tout voir <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+        </article>
+        <article class="hc-topic">
+          <div class="hc-topic-img"><img src="../assets/img/account.png" alt="" width="1024" height="1024" loading="lazy"></div>
+          <div class="hc-topic-body">
+            <h3>Compte</h3>
+            <ul><li><a href="#faq-profile">Profil et réglages</a></li><li><a href="#faq-secure">Sécurité du compte</a></li><li><a href="#faq-delete">Supprimer ton compte</a></li></ul>
+            <a href="#topic-account" class="hc-see-all">Tout voir <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4. FAQ (filtered by the search) ============ -->
+  <section id="help-center" class="hc-faq" aria-labelledby="hc-faq-title">
+    <div class="hc-wrap">
+      <h2 id="hc-faq-title">Questions fréquentes</h2>
+      <p class="hc-results" aria-live="polite"></p>
+      <div class="hc-faq-group" id="topic-buying">
+        <h3>Acheter</h3>
+        <div class="faq-list">
+        <details name="faq" id="faq-order" data-topic="buying">
+          <summary>Comment passer une commande ?</summary>
+          <div class="faq-a"><p>Ouvre la boutique depuis l'application ou depuis son lien (par exemple bimoh.app/#chez-lea), choisis tes produits, la taille ou la quantité, puis valide. Pas besoin d'écrire au vendeur en message privé.</p></div>
+        </details>
+        <details name="faq" id="faq-pay" data-topic="buying">
+          <summary>Comment je paie ma commande ?</summary>
+          <div class="faq-a"><p>Selon ce que la boutique propose : Mobile Money, carte bancaire ou paiement à la livraison. Les moyens disponibles s'affichent avant que tu valides.</p></div>
+        </details>
+        <details name="faq" id="faq-track" data-topic="buying">
+          <summary>Comment suivre ma livraison ?</summary>
+          <div class="faq-a"><p>Chaque commande a son suivi dans l'application, de la préparation jusqu'à la remise. Tu sais toujours où en est ta commande.</p></div>
+        </details>
+        <details name="faq" id="faq-late" data-topic="buying">
+          <summary>Ma commande n'est pas arrivée. Que faire ?</summary>
+          <div class="faq-a"><p>Vérifie d'abord le suivi dans l'application. Si la commande est en retard ou bloquée, contacte la boutique depuis la commande, ou <a href="#contact">écris-nous</a> avec ton numéro de commande.</p></div>
+        </details>
+        <details name="faq" id="faq-refund" data-topic="buying">
+          <summary>Comment annuler une commande ou demander un remboursement ?</summary>
+          <div class="faq-a"><p>Tu peux annuler depuis la commande dans l'application tant que le commerçant n'a pas commencé à la préparer ; si tu as payé en ligne, tu es remboursé intégralement. Pour un article manquant, abîmé ou non conforme, signale-le depuis la commande ou <a href="#report">signale un problème</a>. [Délais et conditions de remboursement.]</p></div>
+        </details>
+        </div>
+      </div>
+      <div class="hc-faq-group" id="topic-selling">
+        <h3>Vendre</h3>
+        <div class="faq-list">
+        <details name="faq" id="faq-shop" data-topic="selling">
+          <summary>Comment ouvrir ma boutique ?</summary>
+          <div class="faq-a"><p>Télécharge l'application, crée ton compte, ajoute ton premier produit et choisis ton adresse bimoh.app/#ta-boutique. Tout est expliqué sur <a href="partners.html">la page Partenaires</a>.</p></div>
+        </details>
+        <details name="faq" id="faq-cost" data-topic="selling">
+          <summary>Combien coûte la vente sur Bimoh ?</summary>
+          <div class="faq-a"><p>Ouvrir ta boutique est gratuit. Une commission est prélevée sur chaque vente. Offre de lancement : 1 % de commission sur tes 10 premières commandes. Les détails sont dans les <a href="terms.html#merchants">Conditions d'utilisation</a>.</p></div>
+        </details>
+        <details name="faq" id="faq-paid" data-topic="selling">
+          <summary>Quand suis-je payé ?</summary>
+          <div class="faq-a"><p>Le paiement en ligne du client est conservé en sécurité, puis crédité sur ton portefeuille Bimoh, moins la commission de Bimoh, une fois la livraison confirmée.</p></div>
+        </details>
+        <details name="faq" id="faq-link" data-topic="selling">
+          <summary>Puis-je changer l'adresse de ma boutique ?</summary>
+          <div class="faq-a"><p>Oui, depuis les réglages. L'ancienne adresse redirige vers la nouvelle pendant un moment, pour que personne ne se perde.</p></div>
+        </details>
+        </div>
+      </div>
+      <div class="hc-faq-group" id="topic-account">
+        <h3>Compte</h3>
+        <div class="faq-list">
+        <details name="faq" id="faq-profile" data-topic="account">
+          <summary>Comment modifier mon profil ou mes réglages ?</summary>
+          <div class="faq-a"><p>Dans l'application, ouvre ton profil pour modifier ton nom, ta photo, ton numéro de téléphone, ton adresse e-mail, tes adresses enregistrées, la langue et les notifications.</p></div>
+        </details>
+        <details name="faq" id="faq-secure" data-topic="account">
+          <summary>Comment protéger mon compte ?</summary>
+          <div class="faq-a"><p>Utilise un mot de passe que tu n'utilises nulle part ailleurs et ne le partage jamais, pas plus que les codes reçus par SMS, même avec quelqu'un qui dit travailler pour Bimoh. Si tu penses que quelqu'un a utilisé ton compte, <a href="#contact">contacte-nous</a> immédiatement.</p></div>
+        </details>
+        <details name="faq" id="faq-delete" data-topic="account">
+          <summary>Comment supprimer mon compte ?</summary>
+          <div class="faq-a"><p>Tu peux demander la suppression de ton compte à tout moment depuis l'application ou en <a href="#contact">nous contactant</a>. Les commandes en cours doivent d'abord être terminées ou annulées. Certaines données sont conservées pour des raisons légales, comme l'explique notre <a href="privacy.html#retention">Avis de confidentialité</a>.</p></div>
+        </details>
+        </div>
+      </div>
+      <div class="hc-faq-group" id="topic-delivering">
+        <h3>Livrer</h3>
+        <div class="faq-list">
+        <details name="faq" id="faq-rider" data-topic="delivering">
+          <summary>Comment devenir pilote ?</summary>
+          <div class="faq-a"><p>Inscris-toi en quelques minutes sur <a href="riders.html">la page Pilotes</a>. Il te faut au moins 21 ans, une pièce d'identité valide, un permis de conduire depuis au moins 1 an, une moto, un vélo électrique ou une voiture, et un smartphone. Ton profil est généralement vérifié sous 1 à 3 jours.</p></div>
+        </details>
+        <details name="faq" id="faq-requests" data-topic="delivering">
+          <summary>Comment je reçois les livraisons ?</summary>
+          <div class="faq-a"><p>Aucune application à télécharger : tu reçois les demandes de livraison directement sur WhatsApp, tu livres le client et tu confirmes la remise en un clic.</p></div>
+        </details>
+        <details name="faq" id="faq-earnings" data-topic="delivering">
+          <summary>Comment suis-je payé en tant que pilote ?</summary>
+          <div class="faq-a"><p>Chaque livraison effectuée est payée. Bimoh prélève une commission sur les gains des pilotes, et le montant restant t'est versé par l'agence de livraison partenaire à laquelle tu es rattaché, selon ses propres conditions.</p></div>
+        </details>
+        </div>
+      </div>
+      <p class="hc-noresult" hidden>Aucune réponse ne correspond à ta question. <a href="#contact">Contacte notre équipe</a>, nous allons t'aider.</p>
+    </div>
+  </section>
+
+  <!-- ============ 5. CONTACT ============ -->
+  <section id="contact" class="hc-contact" aria-labelledby="hc-contact-title">
+    <div class="hc-wrap">
+      <h2 id="hc-contact-title">Toujours besoin d'aide ? Contacte-nous</h2>
+      <div class="hc-contact-grid">
+        <article class="hc-contact-card">
+          <span class="perk-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M4 7l8 6 8-6"/></svg></span>
+          <h3>Par e-mail</h3>
+          <p>Écris-nous, nous te répondrons au plus vite.</p>
+          <a href="mailto:support@bimoh.app" class="btn">support@bimoh.app</a>
+        </article>
+        <article class="hc-contact-card">
+          <span class="perk-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19l1.2-3.6A7.5 7.5 0 1 1 9 18.2z"/><path d="M9.5 9.5c.3 2 2.3 4 4.5 4.6l1-1.2-1.6-.8-.6.7c-.9-.4-1.6-1.1-2-2l.7-.6-.8-1.6z"/></svg></span>
+          <h3>Sur WhatsApp</h3>
+          <p>Discute directement avec notre service client.</p>
+          <!-- Replace # with https://wa.me/YOURNUMBER -->
+          <a href="#" class="btn">Ouvrir WhatsApp</a>
+        </article>
+        <article class="hc-contact-card">
+          <span class="perk-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9.8 9.5a2.3 2.3 0 1 1 3.2 2.1c-.7.3-1 .8-1 1.5v.4"/><path d="M12 16.6v.2"/></svg></span>
+          <h3>Dans l'application</h3>
+          <p>Ouvre l'onglet Aide de l'application pour écrire à l'équipe depuis ton compte.</p>
+          <a href="#download" class="btn">Télécharger l'application</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 6. SAFETY ============ -->
+  <section id="safety" class="hc-safety" aria-labelledby="hc-safety-title">
+    <div class="hc-wrap">
+      <h2 id="hc-safety-title">Sécurité</h2>
+      <p class="hc-lead">Quelques bons réflexes pour acheter et vendre en toute confiance.</p>
+      <div class="hc-safety-grid">
+        <article><h3>Paiement protégé</h3><p>Ton paiement en ligne est conservé en sécurité et n'est transféré au commerçant qu'une fois ta commande reçue.</p></article>
+        <article><h3>Reste sur Bimoh</h3><p>Ne paie jamais une commande en dehors de Bimoh : tu ne serais plus protégé.</p></article>
+        <article><h3>Protège ton compte</h3><p>Ne partage jamais ton mot de passe ni les codes reçus par SMS, même avec quelqu'un qui dit travailler pour Bimoh.</p></article>
+        <article><h3>Vérifie la boutique</h3><p>Regarde les photos, les informations et l'adresse bimoh.app/# de la boutique avant de commander.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 7. REPORT A PROBLEM ============ -->
+  <section id="report" class="hc-report" aria-labelledby="hc-report-title">
+    <div class="hc-wrap hc-report-row">
+      <div>
+        <h2 id="hc-report-title">Signaler un problème</h2>
+        <p>Une boutique suspecte, un contenu inapproprié, un bug dans l'application ou un problème avec une commande ? Raconte-nous tout : nous examinons chaque signalement.</p>
+        <p class="fineprint">En cas d'urgence, contacte d'abord les services d'urgence de ton pays.</p>
+      </div>
+      <!-- This form opens the user's email app. Replace it with a real submission (backend) later. -->
+      <form class="form" id="report-form" data-mailto="support@bimoh.app">
+        <div>
+          <label for="sig-type">Type de problème</label>
+          <select id="sig-type" name="type" required>
+            <option value="">Choisir…</option>
+            <option>Problème avec une commande</option>
+            <option>Problème de paiement</option>
+            <option>Boutique ou vendeur suspect</option>
+            <option>Contenu inapproprié</option>
+            <option>Bug dans l'application</option>
+            <option>Autre</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div>
+            <label for="sig-email">Ton e-mail</label>
+            <input id="sig-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div>
+            <label for="sig-ref">Numéro de commande ou lien de la boutique</label>
+            <input id="sig-ref" name="ref" type="text" placeholder="Facultatif">
+          </div>
+        </div>
+        <div>
+          <label for="sig-msg">Décris le problème</label>
+          <textarea id="sig-msg" name="message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-ink">Envoyer le signalement</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer" id="download">
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <a href="index.html" aria-label="Bimoh, accueil"><img src="../assets/logo/bimoh-logo-horizontal-blanc.svg" alt="Bimoh" width="124" height="34"></a>
+      <!-- Replace # with the App Store / Google Play links -->
+      <div class="stores">
+        <a href="#" class="store-badge" aria-label="Télécharger dans l'App Store"><img src="../assets/img/app-store-badge.png" alt="Télécharger dans l'App Store" height="44"></a>
+        <a href="#" class="store-badge" aria-label="Disponible sur Google Play"><img src="../assets/img/google-play-badge.png" alt="Disponible sur Google Play" height="44"></a>
+      </div>
+    </div>
+    <nav class="footer-cols" aria-label="Pied de page">
+      <div>
+        <p class="fh">Découvrir</p>
+        <ul><li><a href="discover.html#shops">Boutiques</a></li><li><a href="discover.html#services">Services</a></li></ul>
+      </div>
+      <div>
+        <p class="fh">Rejoindre</p>
+        <ul><li><a href="partners.html">Devenir partenaire</a></li><li><a href="riders.html">Devenir pilote</a></li></ul>
+      </div>
+      <div>
+        <p class="fh">Bimoh</p>
+        <ul><li><a href="about.html">À propos</a></li><li><a href="careers.html">Carrières</a></li><li><a href="newsroom.html">Actualités</a></li></ul>
+      </div>
+      <div>
+        <p class="fh">Besoin d'aide ?</p>
+        <ul><li><a href="help.html#contact">Nous contacter</a></li><li><a href="help.html#help-center">Centre d'aide</a></li><li><a href="help.html#safety">Sécurité</a></li><li><a href="help.html#report">Signaler un problème</a></li></ul>
+      </div>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 Bimoh Ltd · Société enregistrée en Angleterre et au pays de Galles</p>
+    <p class="legal"><a href="terms.html">Conditions</a><a href="privacy.html">Confidentialité</a></p>
+    <ul class="socials">
+      <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6" fill="currentColor"/></svg></a></li>
+      <li><a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M14 4v10.5a3.5 3.5 0 1 1-3.5-3.5M14 4c.5 2.6 2.2 4 5 4.2"/></svg></a></li>
+      <li><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14.5 8H16V5h-2a3.5 3.5 0 0 0-3.5 3.5V11H8v3h2.5v6h3v-6H16l.5-3h-3V9a1 1 0 0 1 1-1z"/></svg></a></li>
+      <li><a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M5 19l1.2-3.6A7.5 7.5 0 1 1 9 18.2z"/><path d="M9.5 9.5c.3 2 2.3 4 4.5 4.6l1-1.2-1.6-.8-.6.7c-.9-.4-1.6-1.1-2-2l.7-.6-.8-1.6z"/></svg></a></li>
+    </ul>
+    <p class="lang">Français</p>
+  </div>
+</footer>
+
+<script src="../js/main.js?v=68" defer></script>
+</body>
+</html>
